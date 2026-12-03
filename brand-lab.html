@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="dual-earth" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brand Identity Lab | Alex Tsvetanov</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css?v=2026-12-03-r2">
+  <script src="assets/js/brand-studio.js?v=1"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand-lockup" href="index.html">
+        <svg class="brand-mark" data-brand-mark="live" viewBox="0 0 160 160" aria-hidden="true">
+          <path class="mark-base" d="M71 18H89L144 142H122L80 46L38 142H16Z"/>
+          <path class="mark-accent" d="M55 101L80 120L105 101V118L80 137L55 118Z"/>
+        </svg>
+        <span>Alex Tsvetanov · Brand Lab</span>
+      </a>
+      <div class="header-right">
+        <a class="button button-quiet" style="min-height:36px;padding:0 0.85rem;font-size:0.82rem;" href="index.html"><- Back to Live Site</a>
+        <button class="theme-btn" type="button" data-theme-toggle aria-pressed="false">Light mode</button>
+        <button class="button button-primary" style="min-height:36px;padding:0 0.9rem;font-size:0.82rem;" type="button" data-copy-picks>Copy my picks</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom: var(--sp5);">
+      <div class="wrap">
+        <span class="section-kicker">Interactive Brand Comparison Sheet</span>
+        <h1 style="margin-bottom: var(--sp2);">Compare every identity choice side by side</h1>
+        <p class="hero-lead" style="margin-bottom: var(--sp3);">Every selection you click here syncs directly to the live website (<a href="index.html">index.html</a>) and updates the live browser favicon. Test each option in both dark and light modes, then click <strong>Copy my picks</strong> to lock in your final system.</p>
+        <p class="mono" id="lab-current-summary" style="font-size:0.82rem;color:var(--accent);padding:0.75rem 1rem;border:1px solid var(--accent-line);background:var(--accent-soft);border-radius:var(--radius);max-width:none;"></p>
+      </div>
+    </section>
+
+    <!-- 1. Color Systems & Psychology -->
+    <section class="band" id="palettes">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">01 / Color psychology &amp; architecture</span>
+            <h2>1-color vs. 2-color vs. 3-color palettes</h2>
+          </div>
+          <p>Why the Dec 3 emerald + bright orange mix felt off: cool grey neutrals clashed with a high-chroma orange borrowed from a landscaping palette. Below are five intentional systems calibrated for contrast and unconscious brand signaling.</p>
+        </div>
+
+        <div class="lab-grid lab-grid-2">
+          <!-- Dual Earth -->
+          <article class="specimen-card">
+            <div class="specimen-head">
+              <div>
+                <h3>Slate Pine + Sage + Copper</h3>
+                <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--muted);">3-color harmonized dual-world system</p>
+              </div>
+              <span class="specimen-badge">3-Color</span>
+            </div>
+            <div class="swatch-strip">
+              <div class="swatch-tile" style="background:#0C0E0D;color:#F2EFE9;">#0C0E0D</div>
+              <div class="swatch-tile" style="background:#141816;color:#F2EFE9;">#141816</div>
+              <div class="swatch-tile" style="background:#F6F3EC;color:#151715;">#F6F3EC</div>
+              <div class="swatch-tile" style="background:#2DC98A;color:#081610;">#2DC98A</div>
+              <div class="swatch-tile" style="background:#DF824E;color:#120A05;">#DF824E</div>
+            </div>
+            <p style="margin:0;font-size:0.9rem;color:var(--muted);"><strong>Unconscious meaning:</strong> Cool technical precision meets organic human warmth. By warming the neutral paper/charcoal slightly and using sage for Computer World and muted copper for Real World + primary action, the 3-color system encodes your dual-world brand without clashing.</p>
+            <p style="margin:0;font-size:0.82rem;color:var(--subtle);"><strong>Best if:</strong> You want the two-worlds concept felt visually before a visitor reads a single paragraph.</p>
+            <div><button class="button button-quiet" type="button" data-set-palette="dual-earth" aria-pressed="true">Activate Slate Pine + Sage + Copper</button></div>
+          </article>
+
+          <!-- Emerald -->
+          <article class="specimen-card">
+            <div class="specimen-head">
+              <div>
+                <h3>Obsidian + Precision Emerald</h3>
+                <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--muted);">2-color technical standard (evolved v4)</p>
+              </div>
+              <span class="specimen-badge">2-Color</span>
+            </div>
+            <div class="swatch-strip">
+              <div class="swatch-tile" style="background:#0A0B0D;color:#F2F3F0;">#0A0B0D</div>
+              <div class="swatch-tile" style="background:#121417;color:#F2F3F0;">#121417</div>
+              <div class="swatch-tile" style="background:#F6F6F3;color:#0F1210;">#F6F6F3</div>
+              <div class="swatch-tile" style="background:#1CC978;color:#07130C;">#1CC978</div>
+              <div class="swatch-tile" style="background:#0A7846;color:#FFFFFF;">#0A7846</div>
+            </div>
+            <p style="margin:0;font-size:0.9rem;color:var(--muted);"><strong>Unconscious meaning:</strong> Calibrated emerald bridges terminal/hardware green (NVIDIA, kernel telemetry) with biological vitality (health, recovery) in a single disciplined hue. Cleaner and more legible than neon `#1FE07A`, with zero competing second color.</p>
+            <p style="margin:0;font-size:0.82rem;color:var(--subtle);"><strong>Best if:</strong> You want clean, unambiguous systems authority with maximum calm.</p>
+            <div><button class="button button-quiet" type="button" data-set-palette="emerald" aria-pressed="false">Activate Obsidian + Emerald</button></div>
+          </article>
+
+          <!-- Brass -->
+          <article class="specimen-card">
+            <div class="specimen-head">
+              <div>
+                <h3>Carbon + Brushed Brass</h3>
+                <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--muted);">2-color architectural luxury</p>
+              </div>
+              <span class="specimen-badge">2-Color</span>
+            </div>
+            <div class="swatch-strip">
+              <div class="swatch-tile" style="background:#0B0B0C;color:#F5F2EB;">#0B0B0C</div>
+              <div class="swatch-tile" style="background:#141416;color:#F5F2EB;">#141416</div>
+              <div class="swatch-tile" style="background:#F7F5EF;color:#141311;">#F7F5EF</div>
+              <div class="swatch-tile" style="background:#D6AA56;color:#120E06;">#D6AA56</div>
+              <div class="swatch-tile" style="background:#8D6216;color:#FFFFFF;">#8D6216</div>
+            </div>
+            <p style="margin:0;font-size:0.9rem;color:var(--muted);"><strong>Unconscious meaning:</strong> Precision watchmaking, Leica brass, Porsche Design, executive advisory. Signals seniority, restraint, and permanence. Completely avoids the "junior developer dark-mode + neon green" stereotype.</p>
+            <p style="margin:0;font-size:0.82rem;color:var(--subtle);"><strong>Best if:</strong> You want to project Staff/Principal maturity, consultancy gravitas, and high-end taste.</p>
+            <div><button class="button button-quiet" type="button" data-set-palette="brass" aria-pressed="false">Activate Carbon + Brushed Brass</button></div>
+          </article>
+
+          <!-- Vermilion -->
+          <article class="specimen-card">
+            <div class="specimen-head">
+              <div>
+                <h3>Graphite + Swiss Vermilion</h3>
+                <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--muted);">2-color industrial precision</p>
+              </div>
+              <span class="specimen-badge">2-Color</span>
+            </div>
+            <div class="swatch-strip">
+              <div class="swatch-tile" style="background:#0B0B0D;color:#F5F5F4;">#0B0B0D</div>
+              <div class="swatch-tile" style="background:#141417;color:#F5F5F4;">#141417</div>
+              <div class="swatch-tile" style="background:#F5F5F2;color:#111113;">#F5F5F2</div>
+              <div class="swatch-tile" style="background:#F05240;color:#FFFFFF;">#F05240</div>
+              <div class="swatch-tile" style="background:#C22D1E;color:#FFFFFF;">#C22D1E</div>
+            </div>
+            <p style="margin:0;font-size:0.9rem;color:var(--muted);"><strong>Unconscious meaning:</strong> Dieter Rams, Braun industrial instrumentation, Teenage Engineering, Netflix. High-conviction energy, competitive intensity ("crazy in the good way"), unmistakable in a sea of blue and green tech profiles.</p>
+            <p style="margin:0;font-size:0.82rem;color:var(--subtle);"><strong>Best if:</strong> You want bold, unapologetic energy and Swiss industrial sharpness.</p>
+            <div><button class="button button-quiet" type="button" data-set-palette="vermilion" aria-pressed="false">Activate Graphite + Vermilion</button></div>
+          </article>
+
+          <!-- Monolith -->
+          <article class="specimen-card">
+            <div class="specimen-head">
+              <div>
+                <h3>Architectural Monochrome</h3>
+                <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--muted);">1-color pure ink &amp; titanium</p>
+              </div>
+              <span class="specimen-badge">1-Color</span>
+            </div>
+            <div class="swatch-strip">
+              <div class="swatch-tile" style="background:#09090B;color:#FAFAFA;">#09090B</div>
+              <div class="swatch-tile" style="background:#1A1A1F;color:#FAFAFA;">#1A1A1F</div>
+              <div class="swatch-tile" style="background:#A1A1AA;color:#09090B;">#A1A1AA</div>
+              <div class="swatch-tile" style="background:#F4F3EF;color:#0D0D0F;">#F4F3EF</div>
+              <div class="swatch-tile" style="background:#FFFFFF;color:#0D0D0F;">#FFFFFF</div>
+            </div>
+            <p style="margin:0;font-size:0.9rem;color:var(--muted);"><strong>Unconscious meaning:</strong> Apple Pro, X, Leica Monochrom. Maximum restraint: zero chromatic persuasion, letting real photography, typography, code, and WG21 credentials carry 100% of the weight. Never dates; works on every medium.</p>
+            <p style="margin:0;font-size:0.82rem;color:var(--subtle);"><strong>Best if:</strong> You prefer timeless editorial minimalism over owning a signature color.</p>
+            <div><button class="button button-quiet" type="button" data-set-palette="monolith" aria-pressed="false">Activate Architectural Monochrome</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Logo Marks -->
+    <section id="marks">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">02 / Symbol &amp; favicon stress-test</span>
+            <h2>Five logo mark candidates</h2>
+          </div>
+          <p>Each mark is tested on both dark and light tiles at 16px (browser tab), 32px (header), and 72px (badge), plus a full horizontal wordmark lockup. Every geometry uses pure vector paths with zero font dependency.</p>
+        </div>
+
+        <div class="lab-grid lab-grid-2">
+          <!-- Apex A -->
+          <article class="specimen-card">
+            <div class="specimen-head">
+              <div>
+                <h3>01 · Apex A + Kernel Notch</h3>
+                <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--muted);">Monolith "A" with downward angle-bracket interior</p>
+              </div>
+              <span class="specimen-badge">Recommended</span>
+            </div>
+            <div class="mark-stage">
+              <div class="mark-tile dark-tile">
+                <div class="mark-sizes">
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="apex" viewBox="0 0 160 160" width="16" height="16"></svg>16px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="apex" viewBox="0 0 160 160" width="32" height="32"></svg>32px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="apex" viewBox="0 0 160 160" width="72" height="72"></svg>72px</span>
+                </div>
+              </div>
+              <div class="mark-tile light-tile" data-theme="light">
+                <div class="mark-sizes">
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="apex" viewBox="0 0 160 160" width="16" height="16"></svg>16px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="apex" viewBox="0 0 160 160" width="32" height="32"></svg>32px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="apex" viewBox="0 0 160 160" width="72" height="72"></svg>72px</span>
+                </div>
+              </div>
+            </div>
+            <div class="lockup-bar">
+              <svg class="brand-mark" data-brand-mark="apex" viewBox="0 0 160 160"></svg>
+              <span>Alex Tsvetanov</span>
+            </div>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Unites your initial (A), a C++ bracket pointing downward ("all the way down"), and a structural mountain peak into one unmistakable silhouette. Globally readable in English and Bulgarian.</p>
+            <div><button class="button button-quiet" type="button" data-set-mark="apex" aria-pressed="true">Select Apex A</button></div>
+          </article>
+
+          <!-- Dual Spine Brackets -->
+          <article class="specimen-card">
+            <div class="specimen-head">
+              <div>
+                <h3>02 · Dual Spine &lt;|&gt;</h3>
+                <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--muted);">Two worlds united by one spine, framed as C++ template brackets</p>
+              </div>
+              <span class="specimen-badge">Dual-World</span>
+            </div>
+            <div class="mark-stage">
+              <div class="mark-tile dark-tile">
+                <div class="mark-sizes">
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="brackets" viewBox="0 0 160 160" width="16" height="16"></svg>16px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="brackets" viewBox="0 0 160 160" width="32" height="32"></svg>32px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="brackets" viewBox="0 0 160 160" width="72" height="72"></svg>72px</span>
+                </div>
+              </div>
+              <div class="mark-tile light-tile" data-theme="light">
+                <div class="mark-sizes">
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="brackets" viewBox="0 0 160 160" width="16" height="16"></svg>16px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="brackets" viewBox="0 0 160 160" width="32" height="32"></svg>32px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="brackets" viewBox="0 0 160 160" width="72" height="72"></svg>72px</span>
+                </div>
+              </div>
+            </div>
+            <div class="lockup-bar">
+              <svg class="brand-mark" data-brand-mark="brackets" viewBox="0 0 160 160"></svg>
+              <span>Alex Tsvetanov</span>
+            </div>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Encodes your entire brand thesis in three crisp strokes: Real World and Computer World mirrored around a central spine of rigor, while reading unmistakably as C++ syntax.</p>
+            <div><button class="button button-quiet" type="button" data-set-mark="brackets" aria-pressed="false">Select Dual Spine &lt;|&gt;</button></div>
+          </article>
+
+          <!-- Descent v2 -->
+          <article class="specimen-card">
+            <div class="specimen-head">
+              <div>
+                <h3>03 · Descent Mark v2</h3>
+                <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--muted);">Refined three-chevron stack over an accented metal baseline</p>
+              </div>
+              <span class="specimen-badge">Evolution</span>
+            </div>
+            <div class="mark-stage">
+              <div class="mark-tile dark-tile">
+                <div class="mark-sizes">
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="descent" viewBox="0 0 160 160" width="16" height="16"></svg>16px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="descent" viewBox="0 0 160 160" width="32" height="32"></svg>32px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="descent" viewBox="0 0 160 160" width="72" height="72"></svg>72px</span>
+                </div>
+              </div>
+              <div class="mark-tile light-tile" data-theme="light">
+                <div class="mark-sizes">
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="descent" viewBox="0 0 160 160" width="16" height="16"></svg>16px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="descent" viewBox="0 0 160 160" width="32" height="32"></svg>32px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="descent" viewBox="0 0 160 160" width="72" height="72"></svg>72px</span>
+                </div>
+              </div>
+            </div>
+            <div class="lockup-bar">
+              <svg class="brand-mark" data-brand-mark="descent" viewBox="0 0 160 160"></svg>
+              <span>Alex Tsvetanov</span>
+            </div>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Tighter optical proportions than the v4 draft, with the accent shifted onto the metal baseline so the chevrons read as clean architecture rather than a download icon.</p>
+            <div><button class="button button-quiet" type="button" data-set-mark="descent" aria-pressed="false">Select Descent v2</button></div>
+          </article>
+
+          <!-- Kernel Strata -->
+          <article class="specimen-card">
+            <div class="specimen-head">
+              <div>
+                <h3>04 · Kernel Strata</h3>
+                <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--muted);">Stepped system layers grounded by an active terminal block</p>
+              </div>
+              <span class="specimen-badge">Swiss Grid</span>
+            </div>
+            <div class="mark-stage">
+              <div class="mark-tile dark-tile">
+                <div class="mark-sizes">
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="strata" viewBox="0 0 160 160" width="16" height="16"></svg>16px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="strata" viewBox="0 0 160 160" width="32" height="32"></svg>32px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="strata" viewBox="0 0 160 160" width="72" height="72"></svg>72px</span>
+                </div>
+              </div>
+              <div class="mark-tile light-tile" data-theme="light">
+                <div class="mark-sizes">
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="strata" viewBox="0 0 160 160" width="16" height="16"></svg>16px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="strata" viewBox="0 0 160 160" width="32" height="32"></svg>32px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="strata" viewBox="0 0 160 160" width="72" height="72"></svg>72px</span>
+                </div>
+              </div>
+            </div>
+            <div class="lockup-bar">
+              <svg class="brand-mark" data-brand-mark="strata" viewBox="0 0 160 160"></svg>
+              <span>Alex Tsvetanov</span>
+            </div>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Reads like a hardware spec emblem: call-stack layers narrowing toward bare metal, with a single live accent register. Razor-sharp at 16px and looks great embroidered or engraved.</p>
+            <div><button class="button button-quiet" type="button" data-set-mark="strata" aria-pressed="false">Select Kernel Strata</button></div>
+          </article>
+
+          <!-- Cyrillic AC -->
+          <article class="specimen-card">
+            <div class="specimen-head">
+              <div>
+                <h3>05 · Cyrillic АЦ Monogram</h3>
+                <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--muted);">Interlocking Bulgarian initials adapted to all five palettes</p>
+              </div>
+              <span class="specimen-badge">Cultural</span>
+            </div>
+            <div class="mark-stage">
+              <div class="mark-tile dark-tile">
+                <div class="mark-sizes">
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="ac" viewBox="0 0 160 160" width="16" height="16"></svg>16px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="ac" viewBox="0 0 160 160" width="32" height="32"></svg>32px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="ac" viewBox="0 0 160 160" width="72" height="72"></svg>72px</span>
+                </div>
+              </div>
+              <div class="mark-tile light-tile" data-theme="light">
+                <div class="mark-sizes">
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="ac" viewBox="0 0 160 160" width="16" height="16"></svg>16px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="ac" viewBox="0 0 160 160" width="32" height="32"></svg>32px</span>
+                  <span class="size-sample"><svg class="brand-mark" data-brand-mark="ac" viewBox="0 0 160 160" width="72" height="72"></svg>72px</span>
+                </div>
+              </div>
+            </div>
+            <div class="lockup-bar">
+              <svg class="brand-mark" data-brand-mark="ac" viewBox="0 0 160 160"></svg>
+              <span>Alex Tsvetanov</span>
+            </div>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Distinctly personal and rooted in Bulgaria. Trade-off: international engineers outside Cyrillic countries read Ц as an abstract U/4 rather than your surname initial.</p>
+            <div><button class="button button-quiet" type="button" data-set-mark="ac" aria-pressed="false">Select Cyrillic АЦ</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Taglines -->
+    <section class="band" id="taglines">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker secondary">03 / Positioning lines</span>
+            <h2>Six tagline options</h2>
+          </div>
+          <p>Every candidate carries the dual-world thesis (systems rigor + personal discipline) without sounding like a motivational poster or AI-generated copy. Click any option to preview it live in the hero.</p>
+        </div>
+
+        <div class="lab-grid lab-grid-3">
+          <article class="specimen-card">
+            <span class="specimen-badge">Recommended</span>
+            <p class="tagline-sample">One discipline.<br><span style="color:var(--accent);">Every system.</span></p>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Broad enough to hold C++, WG21, and physical/mental discipline in four words, with zero self-help cliché. Reads seriously to a Staff Engineer and a general reader alike.</p>
+            <div style="margin-top:auto;"><button class="button button-quiet" type="button" data-set-tagline="one-discipline" aria-pressed="true">Use in Hero</button></div>
+          </article>
+
+          <article class="specimen-card">
+            <span class="specimen-badge">Sharpest</span>
+            <p class="tagline-sample">All the way<br><span style="color:var(--accent);">down.</span></p>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Your strongest existing phrase promoted to lead. Immediately signals syscall/hardware depth and no-shortcuts character in four words.</p>
+            <div style="margin-top:auto;"><button class="button button-quiet" type="button" data-set-tagline="all-the-way-down" aria-pressed="false">Use in Hero</button></div>
+          </article>
+
+          <article class="specimen-card">
+            <span class="specimen-badge">Direct</span>
+            <p class="tagline-sample">No black<br><span style="color:var(--accent);">boxes.</span></p>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Memorable, slightly defiant, unmistakably engineering-native. Works naturally for both OS internals and honest self-measurement.</p>
+            <div style="margin-top:auto;"><button class="button button-quiet" type="button" data-set-tagline="no-black-boxes" aria-pressed="false">Use in Hero</button></div>
+          </article>
+
+          <article class="specimen-card">
+            <span class="specimen-badge">Grounded</span>
+            <p class="tagline-sample">Fundamentals,<br><span style="color:var(--accent);">not shortcuts.</span></p>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Your exact spoken phrase from the Identity Questionnaire. Plain, credible, zero posturing.</p>
+            <div style="margin-top:auto;"><button class="button button-quiet" type="button" data-set-tagline="fundamentals-first" aria-pressed="false">Use in Hero</button></div>
+          </article>
+
+          <article class="specimen-card">
+            <span class="specimen-badge">Technical</span>
+            <p class="tagline-sample">Go beneath<br><span style="color:var(--accent);">the abstraction.</span></p>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Leans slightly more technical up front while still inviting curiosity about how mind, body, and code really operate.</p>
+            <div style="margin-top:auto;"><button class="button button-quiet" type="button" data-set-tagline="beneath-abstraction" aria-pressed="false">Use in Hero</button></div>
+          </article>
+
+          <article class="specimen-card">
+            <span class="specimen-badge">Previous v4</span>
+            <p class="tagline-sample">Master yourself.<br><span style="color:var(--accent);">Master the system.</span></p>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Kept here as the baseline so you can compare it directly against the five alternatives above.</p>
+            <div style="margin-top:auto;"><button class="button button-quiet" type="button" data-set-tagline="master-both" aria-pressed="false">Use in Hero</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Portrait Direction -->
+    <section id="portraits">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">04 / Face-led presentation</span>
+            <h2>Hero visual options</h2>
+          </div>
+          <p>Both photography options are real, unretouched photographs of you (no AI-generated portraits). Choose whether the hero leads with your face or with the geometric symbol.</p>
+        </div>
+
+        <div class="lab-grid lab-grid-3">
+          <article class="specimen-card">
+            <img class="portrait-compare-img" src="assets/brand/portrait-studio-960.webp" alt="Studio portrait of Alex Tsvetanov" style="object-position:50% 20%;">
+            <h3>Studio portrait (CV photo)</h3>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Sharp, direct eye contact, warm and approachable, matches your CV for instant recognition with recruiters and conference organizers.</p>
+            <div style="margin-top:auto;"><button class="button button-quiet" type="button" data-set-portrait="studio" aria-pressed="true">Use Studio Portrait</button></div>
+          </article>
+
+          <article class="specimen-card">
+            <img class="portrait-compare-img" src="assets/brand/portrait.webp" alt="Outdoor portrait of Alex Tsvetanov in a leather jacket" style="object-position:86% 24%;">
+            <h3>Outdoor leather jacket</h3>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Higher edge and personal character; fits dark palettes strongly. Slightly tighter crop on the right side.</p>
+            <div style="margin-top:auto;"><button class="button button-quiet" type="button" data-set-portrait="outdoor" aria-pressed="false">Use Outdoor Portrait</button></div>
+          </article>
+
+          <article class="specimen-card">
+            <div class="mark-tile dark-tile" style="aspect-ratio:4/4.2;width:100%;">
+              <svg class="brand-mark" data-brand-mark="live" viewBox="0 0 160 160" width="140" height="140"></svg>
+            </div>
+            <h3>Architectural mark only</h3>
+            <p style="margin:0;font-size:0.88rem;color:var(--muted);">Ultra-minimal geometric hero; keeps photography reserved for the OpenFest speaking stage and About section.</p>
+            <div style="margin-top:auto;"><button class="button button-quiet" type="button" data-set-portrait="mark-only" aria-pressed="false">Use Mark Only</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span class="footer-sign">Brand Identity Lab · Alex Tsvetanov</span>
+      <a class="button button-primary" style="min-height:38px;font-size:0.85rem;" href="index.html">Preview full site with active picks -></a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,1128 +1,842 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-palette="dual-earth" data-theme="dark">
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <!-- Favicons -->
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
-  
-  <!-- Metadata -->
-
-  <link rel="manifest" href="assets/img/site.webmanifest">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alex Tsvetanov | C++ Systems Engineer &amp; Researcher</title>
-  <meta name="description" content="Alex Tsvetanov is a C++ systems engineer in Sofia, Bulgaria. Explore his work on Coroute, compile-time Protobuf, ORM, research, and technical talks.">
+  <meta name="description" content="Alex Tsvetanov is a Senior C++ systems engineer, ISO WG21 member, researcher and speaker in Sofia, Bulgaria: coroutine I/O, compile-time C++, distributed systems, publications and talks.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://alex-tsvetanov.github.io/">
-  <meta property="og:title" content="Alex Tsvetanov — C++ Systems Engineer &amp; Researcher">
-  <meta property="og:description" content="Alex Tsvetanov is a C++ systems engineer in Sofia, Bulgaria. Explore his work on Coroute, compile-time Protobuf, ORM, research, and technical talks.">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="preload" href="assets/brand/fonts/IBMPlexSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/brand/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/brand/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css?v=2026-12-03-r2">
+
   <meta property="og:type" content="profile">
-  <meta property="og:url" content="https://alex-tsvetanov.github.io/">
   <meta property="og:site_name" content="Alex Tsvetanov">
   <meta property="og:locale" content="en_GB">
-  <meta property="og:image" content="https://alex-tsvetanov.github.io/assets/img/profile-img-4.webp">
+  <meta property="og:url" content="https://alex-tsvetanov.github.io/">
+  <meta property="og:title" content="Alex Tsvetanov | C++ Systems Engineer &amp; Researcher">
+  <meta property="og:description" content="Senior C++ systems engineer, ISO WG21 member, researcher and speaker in Sofia, Bulgaria.">
+  <meta property="og:image" content="https://alex-tsvetanov.github.io/assets/brand/portrait-studio-960.webp">
   <meta property="og:image:alt" content="Alex Tsvetanov">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@coder_of_worlds">
   <meta name="twitter:creator" content="@coder_of_worlds">
-  <meta name="twitter:title" content="Alex Tsvetanov — C++ Systems Engineer &amp; Researcher">
-  <meta name="twitter:description" content="Alex Tsvetanov is a C++ systems engineer in Sofia, Bulgaria. Explore his work on Coroute, compile-time Protobuf, ORM, research, and technical talks.">
-  <meta name="twitter:image" content="https://alex-tsvetanov.github.io/assets/img/profile-img-4.webp">
-  <meta name="twitter:image:alt" content="Alex Tsvetanov">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://alex-tsvetanov.github.io/#person", "name": "Alex Tsvetanov", "alternateName": "Алекс Цветанов", "url": "https://alex-tsvetanov.github.io/", "jobTitle": "Senior C++ Engineer", "description": "Systems engineer, researcher and educator based in Sofia, Bulgaria.", "knowsAbout": ["C++", "Systems programming", "Concurrency", "Asynchronous I/O", "Distributed systems", "Compile-time programming"], "sameAs": ["https://www.linkedin.com/in/alex-tsvetanov/", "https://github.com/Alex-Tsvetanov/", "https://twitter.com/coder_of_worlds", "https://www.instagram.com/tsvetanov__alex/"]}, {"@type": "WebSite", "@id": "https://alex-tsvetanov.github.io/#website", "url": "https://alex-tsvetanov.github.io/", "name": "Alex Tsvetanov", "inLanguage": "en", "publisher": {"@id": "https://alex-tsvetanov.github.io/#person"}}, {"@type": "ProfilePage", "@id": "https://alex-tsvetanov.github.io/#profile", "url": "https://alex-tsvetanov.github.io/", "name": "Alex Tsvetanov | C++ Systems Engineer & Researcher", "description": "Alex Tsvetanov is a C++ systems engineer in Sofia, Bulgaria. Explore his work on Coroute, compile-time Protobuf, ORM, research, and technical talks.", "inLanguage": "en", "mainEntity": {"@id": "https://alex-tsvetanov.github.io/#person"}, "isPartOf": {"@id": "https://alex-tsvetanov.github.io/#website"}}]}</script>
-  <link rel="stylesheet" href="/assets/css/site-discovery.css?v=1">
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://alex-tsvetanov.github.io/#person","name":"Alex Tsvetanov","alternateName":"Алекс Цветанов","url":"https://alex-tsvetanov.github.io/","image":"https://alex-tsvetanov.github.io/assets/brand/portrait-studio-960.webp","jobTitle":"Senior C++ Engineer","description":"Systems engineer, ISO C++ WG21 member, researcher and speaker based in Sofia, Bulgaria.","knowsAbout":["C++","Systems programming","Concurrency","Asynchronous I/O","Distributed systems","Compile-time programming"],"sameAs":["https://www.linkedin.com/in/alex-tsvetanov/","https://github.com/Alex-Tsvetanov/","https://www.instagram.com/tsvetanov__alex/"]},{"@type":"WebSite","@id":"https://alex-tsvetanov.github.io/#website","url":"https://alex-tsvetanov.github.io/","name":"Alex Tsvetanov","inLanguage":"en","publisher":{"@id":"https://alex-tsvetanov.github.io/#person"}},{"@type":"ProfilePage","url":"https://alex-tsvetanov.github.io/","name":"Alex Tsvetanov | C++ Systems Engineer & Researcher","inLanguage":"en","mainEntity":{"@id":"https://alex-tsvetanov.github.io/#person"},"isPartOf":{"@id":"https://alex-tsvetanov.github.io/#website"}}]}</script>
+  <script src="assets/js/brand-studio.js?v=1"></script>
   <script src="/assets/js/analytics-config.js?v=1" defer></script>
   <script src="/assets/js/site-analytics.js?v=1" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ======= Mobile nav toggle button ======= -->
-  <!-- <button type="button" class="mobile-nav-toggle d-xl-none"><i class="bi bi-list mobile-nav-toggle"></i></button> -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
-  <!-- ======= Header ======= -->
-  <header id="header" class="d-flex flex-column justify-content-center">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand-lockup" href="#top">
+        <svg class="brand-mark" data-brand-mark="live" viewBox="0 0 160 160" aria-hidden="true">
+          <path class="mark-base" d="M71 18H89L144 142H122L80 46L38 142H16Z"/>
+          <path class="mark-accent" d="M55 101L80 120L105 101V118L80 137L55 118Z"/>
+        </svg>
+        <span>Alex Tsvetanov</span>
+      </a>
 
-    <nav id="navbar" class="navbar nav-menu">
-      <ul>
-        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-      </ul>
-    </nav><!-- .nav-menu -->
-
-  </header><!-- End Header -->
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center">
-    <div class="container" data-aos="zoom-in" data-aos-delay="100">
-      <h1>Alex Tsvetanov</h1>
-      <p>I'm <span class="typed" data-typed-items="a Senior Software Engineer, an Entrepreneur, Coder of Worlds">a Senior Software Engineer</span></p>
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/alex-tsvetanov/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        <a href="https://github.com/alex-tsvetanov/" class="github"><i class="bx bxl-github"></i></a>
-        <a href="https://www.facebook.com/alex.tsvetanov.2002" class="facebook"><i class="bx bxl-facebook"></i></a>
-        <a href="https://www.instagram.com/tsvetanov__alex/" class="instagram"><i class="bx bxl-instagram"></i></a>
+      <div class="header-right">
+        <nav id="site-nav" popover aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#work">Systems</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#method">Method</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="CV.pdf?v=2026-12-02" download>CV</a></li>
+            <li><a class="nav-lab" href="brand-lab.html">Brand Lab</a></li>
+          </ul>
+        </nav>
+        <button class="theme-btn" type="button" data-theme-toggle aria-pressed="false">Light mode</button>
+        <button class="menu-button" type="button" popovertarget="site-nav">Menu</button>
       </div>
     </div>
-  </section><!-- End Hero -->
+  </header>
 
   <main id="main">
-
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container" data-aos="fade-up">
-    
-        <div class="section-title">
-          <h2>About</h2>
-        </div>
-    
-        <div class="row">
-          <div class="col-lg-5">
-            <img src="assets/img/profile-img-4.webp" class="img-fluid" alt="Alex Tsvetanov" width="960" height="1280" decoding="async">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-meta">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Senior C++ Systems Engineer · ISO C++ WG21 · Sofia, Bulgaria</span>
+            </div>
+            <h1 class="hero-title" id="hero-title">
+              <span id="hero-line-1">One discipline.</span>
+              <span class="line-accent" id="hero-line-2">Every system.</span>
+            </h1>
+            <p class="hero-sub" id="hero-sub">Production C++ systems, ISO WG21 standards work, and first-principles habits that hold up under load.</p>
+            <p class="hero-lead">I build cross-platform C++ where software meets the operating system: asynchronous kernel I/O (IOCP, io_uring, kqueue), QUIC, TLS, gRPC, and compile-time libraries. Writing C++ since 2012, shipping production systems since 2019.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#experience">Production impact</a>
+              <a class="button button-quiet" href="#work">Explore systems</a>
+              <a class="button button-quiet" href="CV.pdf?v=2026-12-02" download>Download CV</a>
+            </div>
           </div>
-          <div class="col-lg-7 pt-4 pt-lg-0 content">
-            <h3>Software Engineer</h3>
-            <p class="fst-italic">
-              High-Performance Systems Engineer specializing in C++20 concurrency and cross-platform I/O systems for Windows, Linux, and macOS. Experienced in distributed system design, low-latency optimization, and production deployment. Recognized for debugging complex concurrency issues, collaborating across teams, and continuously improving performance and scalability.
-            </p>
-    
-            <h3>Entrepreneur</h3>
-            <p class="fst-italic">
-              At 16, I began turning my school projects into real-world applications. From 2018 to 2022, I co-founded and developed Headstarter, aimed at preparing high school students for life beyond school by connecting them with internships and career opportunities.
-            </p>
-    
-            <h3>eSports Enthusiast</h3>
-            <p class="fst-italic">
-              Since 2021, I've been actively involved in the eSports scene, particularly around League of Legends. I've worked as a coach, analyst, and team manager - developing skills in leadership, strategic thinking, and performance optimization. Lately, I enjoy casting matches as a color commentator, blending technical knowledge with real-time analysis.
-            </p>
 
-    
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>12 August 2002</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span><a href="tel:+359988329931">+359 988 329 931</a></span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Sofia, Bulgaria</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>23</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.Eng. in Computer and Software Engineering</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span><a href="mailto:alex_tsvetanov_2002@abv.bg">alex_tsvetanov_2002@abv.bg</a></span></li>
-                </ul>
+          <div class="hero-visual" id="hero-visual">
+            <div class="portrait-frame" id="hero-portrait-frame">
+              <img id="hero-portrait-img" src="assets/brand/portrait-studio-960.webp" srcset="assets/brand/portrait-studio-640.webp 640w, assets/brand/portrait-studio-960.webp 960w" sizes="(min-width: 60rem) 28rem, 100vw" alt="Alex Tsvetanov, portrait in a collared shirt" width="960" height="960" fetchpriority="high">
+              <svg class="brand-mark hero-mark-large" data-brand-mark="live" viewBox="0 0 160 160" aria-hidden="true">
+                <path class="mark-base" d="M71 18H89L144 142H122L80 46L38 142H16Z"/>
+                <path class="mark-accent" d="M55 101L80 120L105 101V118L80 137L55 118Z"/>
+              </svg>
+              <div class="mark-overlay">
+                <svg class="brand-mark" data-brand-mark="live" viewBox="0 0 160 160" aria-hidden="true">
+                  <path class="mark-base" d="M71 18H89L144 142H122L80 46L38 142H16Z"/>
+                  <path class="mark-accent" d="M55 101L80 120L105 101V118L80 137L55 118Z"/>
+                </svg>
+                <span>All the way down.</span>
               </div>
             </div>
-    
           </div>
+        </div>
+
+        <div class="credentials-strip" aria-labelledby="profile-facts-title">
+          <h2 id="profile-facts-title" class="sr-only">Profile facts</h2>
+          <ul class="facts-grid">
+            <li>
+              <strong>ISO C++ (WG21)</strong>
+              <span>Member via BDS TC 57, representing TU-Sofia</span>
+            </li>
+            <li>
+              <strong>31 Data Centers</strong>
+              <span>Led team of 4 to ship Acronis Disaster Recovery GA</span>
+            </li>
+            <li>
+              <strong>4 Publications</strong>
+              <span>3 IEEE conference papers (1 solo) + 2017 security paper</span>
+            </li>
+            <li>
+              <strong>4 Technical Talks</strong>
+              <span>DEV.BG C/C++ (2026) and OpenFest (2024, 2025)</span>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- ======= Facts Section ======= -->
-    <section id="facts" class="facts">
-      <div class="container" data-aos="fade-up">
-    
-        <div class="section-title">
-          <h2>Facts</h2>
-          <p>
-            Over the past decade, I've developed over 100 repositories and authored 27M+ lines of code across dozens of programming languages and platforms.
-            My background spans startup leadership, international research, mentoring, and competitive programming  -  blending engineering rigor with entrepreneurial drive and community spirit.
-          </p>        
-        </div>
-    
-        <div class="row justify-content-center">
-    
-          <div class="col-lg-3 col-md-6">
-            <div class="count-box">
-              <i class="bi bi-code-slash"></i>
-              <span data-purecounter-start="0" data-purecounter-end="27034590" data-purecounter-duration="2" class="purecounter"></span>
-              <p>Lines of Code</p>
-            </div>
+    <section class="band" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">01 / Production track record</span>
+            <h2 id="experience-title">Systems shipped to production</h2>
           </div>
-    
-          <div class="col-lg-3 col-md-6 mt-5 mt-md-0">
-            <div class="count-box">
-              <i class="bi bi-kanban"></i>
-              <span data-purecounter-start="0" data-purecounter-end="107" data-purecounter-duration="2" class="purecounter"></span>
-              <p>Public Repositories</p>
-            </div>
-          </div>
-    
-          <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
-            <div class="count-box">
-              <i class="bi bi-award"></i>
-              <span data-purecounter-start="0" data-purecounter-end="37" data-purecounter-duration="2" class="purecounter"></span>
-              <p>Awards & Publications</p>
-            </div>
-          </div>
-    
-          <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
-            <div class="count-box">
-              <i class="bi bi-mic"></i>
-              <span data-purecounter-start="0" data-purecounter-end="45" data-purecounter-duration="2" class="purecounter"></span>
-              <p>eSports Casts</p>
-            </div>
-          </div>
-    
-        </div>
-    
-      </div>
-    </section>
-        
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container" data-aos="fade-up">
-    
-        <div class="section-title">
-          <h2>Skills</h2>
-        </div>
-    
-        <div class="row skills-content">
-    
-          <!-- Left Column -->
-          <div class="col-lg-6">
-    
-            <h4>Programming Languages</h4>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" class="me-1" loading="lazy" decoding="async"> C++ <i class="val">100%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="100"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" class="me-1" loading="lazy" decoding="async"> C <i class="val">100%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="100"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" class="me-1" loading="lazy" decoding="async"> C# <i class="val">90%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" class="me-1" loading="lazy" decoding="async"> Java <i class="val">80%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="me-1" loading="lazy" decoding="async"> Python <i class="val">80%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="me-1" loading="lazy" decoding="async"> JavaScript <i class="val">90%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" class="me-1" loading="lazy" decoding="async"> TypeScript <i class="val">90%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90"></div></div>
-            </div>
-    
-        <h4>Tools & DevOps</h4>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="me-1" loading="lazy" decoding="async"> Git <i class="val">100%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="100"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="CVS (example)" class="me-1" loading="lazy" decoding="async"> CVS <i class="val">80%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80"></div></div>
-            </div>
-    
-        <h4>Databases</h4>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" class="me-1" loading="lazy" decoding="async"> PostgreSQL <i class="val">90%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" class="me-1" loading="lazy" decoding="async"> MySQL <i class="val">85%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="85"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" class="me-1" loading="lazy" decoding="async"> MongoDB <i class="val">90%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90"></div></div>
-            </div>
-    
-          </div>
-    
-          <!-- Right Column -->
-          <div class="col-lg-6">
-    
-        <h4>Frameworks & Ecosystems</h4>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET" class="me-1" loading="lazy" decoding="async"> ASP.NET <i class="val">80%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80"></div></div>
-            </div>
-            <!-- WPF and MAUI don't have icons, reused .NET -->
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt="WPF" class="me-1" loading="lazy" decoding="async"> WPF <i class="val">90%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt="MAUI" class="me-1" loading="lazy" decoding="async"> MAUI <i class="val">95%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="95"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" class="me-1" loading="lazy" decoding="async"> Spring <i class="val">80%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" class="me-1" loading="lazy" decoding="async"> Flask <i class="val">80%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" class="me-1" loading="lazy" decoding="async"> Node.js <i class="val">90%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular" class="me-1" loading="lazy" decoding="async"> Angular <i class="val">80%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80"></div></div>
-            </div>
-            <h4>Interfacing & Protocols</h4>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wasm/wasm-original.svg" alt="C Interfacing" class="me-1" loading="lazy" decoding="async"> Native Interfacing: C Bindings, Ruby FFI, WebAssembly <i class="val">100%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="100"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="gRPC" class="me-1" loading="lazy" decoding="async"> ProtoBuf and gRPC <i class="val">90%</i>
-              </span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90"></div></div>
-            </div>
-    
-            <div class="progress">
-              <h4>CS Fundamentals</h4>
-            </div>
-            <div class="progress">
-              <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codepen/codepen-original.svg" alt="Algorithms and Data Structures" class="me-1" loading="lazy" decoding="async"> Algorithms and Data Structures <i class="val">90%</i></span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill"><img src="https://icons.getbootstrap.com/assets/icons/cpu-fill.svg" alt="Multithreading & Concurrency" class="me-1" loading="lazy" decoding="async"> Multithreading & Concurrency <i class="val">80%</i></span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80"></div></div>
-            </div>
-            <div class="progress">
-              <span class="skill"><img src="https://icons.getbootstrap.com/assets/icons/journal-code.svg" alt="Scientific Publications" class="me-1" loading="lazy" decoding="async"> Scientific Publications <i class="val">85%</i></span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="85"></div></div>
-            </div>
-    
-          </div>
-        </div>
-      </div>
-    </section>
-    
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Resume</h2>
-          <!--<p>I am Alex Tsvetanov and I have graduated from Sofia High School of Mathematics with an excellent grade in 2021. I deal with programming since 3rd grade and I am keen on everything related to web development, starting from web application architecture, middleware systems, and databases.</p>
-          <p>In particular, I enjoy creating back-end functionality that is designed to meet the needs of the ongoing and future goals set by the business.</p>
-          -->
+          <p>Problem first, business outcome second, architecture underneath. Five years of full-time engineering across global infrastructure, rendering, and distributed backend teams (plus part-time C++ from age 16).</p>
         </div>
 
-        <div class="row">
-            <div class="col-lg-6">
-                <h3 class="resume-title">Summary</h3>
-                <div class="resume-item pb-0">
-                    <h4>Alex Tsvetanov</h4>
-                    <p><em>High-Performance Systems Engineer specializing in C++20 concurrency and cross-platform I/O systems, with 6+ years of professional experience across global companies.</em></p>
-                    <ul>
-                        <li>Sofia, Bulgaria</li>
-                        <li>(+359) 988-329-931</li>
-                        <li>alex_tsvetanov_2002@abv.bg</li>
-                    </ul>
-                </div>
+        <ol class="timeline" reversed>
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">Jul 2025 - Present</span>
+              <span class="timeline-org"><a href="https://www.acronis.com/en/">Acronis</a></span>
+              <span class="timeline-loc">Sofia, Bulgaria · Full-time</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Senior C++ Engineer</h3>
+              <ul class="impact-list">
+                <li><strong>Disaster Recovery to GA:</strong> Customers could not recover workloads without leaving the product. Led a cross-functional team of 4 to ship failover, failback, and replicas from the console for Cyber Frame and Virtuozzo Hybrid Infrastructure across 31 production data centers.</li>
+                <li><strong>Customer billing pipeline:</strong> The product shipped with no way to invoice tenants. Built per-tenant usage metering, aggregation, and reporting, then tracked down and fixed root causes of billing faults across 4 data centers.</li>
+                <li><strong>Kubernetes file-level restore:</strong> Restoring a single file previously required restoring an entire volume. Shipped file-level restore with incremental backup for multi-terabyte Kubernetes clusters on an agent I rewrote from C++ to Go.</li>
+                <li><strong>CI triage automation:</strong> Automated manual build-failure triage with an AI-assisted Jenkins analyser over Jenkins, Jira, Bitbucket, and Git APIs; integrated the <a href="https://github.com/hyphen-2025/cyber-pilot">Cypilot</a> SDLC kit into team workflow.</li>
+              </ul>
+            </div>
+          </li>
 
-                <h3 class="resume-title">Education</h3>
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">Jul 2023 - Jul 2025</span>
+              <span class="timeline-org"><a href="https://www.chaos.com/">Chaos Group</a></span>
+              <span class="timeline-loc">Sofia, Bulgaria · Full-time</span>
+            </div>
+            <div class="timeline-body">
+              <h3>C++ Engineer</h3>
+              <ul class="impact-list">
+                <li><strong>5x interactive viewport speedup:</strong> Artists were blocked by slow point-cloud rendering. Rewrote transformation kernels with <a href="https://github.com/xtensor-stack/xsimd">xsimd</a> (SSE through AVX-512), making large scenes interactive.</li>
+                <li><strong>Compile-time API boundary:</strong> Ruby integration typos in V-Ray were reaching customers at runtime. Authored <a href="https://github.com/ChaosGroup/sketchup-cpp-api">sketchup-cpp-api</a> to catch that class of defects at compile time; Chaos open-sourced the library.</li>
+                <li><strong>Rendering stability:</strong> Refactored rendering subsystems for thread safety and cache locality, eliminating recurring crashes across hardware and scene scales.</li>
+              </ul>
+            </div>
+          </li>
 
-                <div class="resume-item">
-                  <h4>Master of Engineering in Computer and Software Engineering</h4>
-                  <h5>2026 - 2027</h5>
-                  <p><em>Technical University of Sofia, Bulgaria</em></p>
-                  <p>One year, 60 ECTS, Faculty of Computer Systems and Technologies. Coursework in cloud computing and distributed deployment, computer vision, mobile and fixed communication networks, advanced database technologies, metaheuristics and parallel implementation, UML object oriented design, natural language interfaces, network and information security, and modern Java. Studied alongside full time work.</p>
-                </div>
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">Nov 2022 - Jul 2023</span>
+              <span class="timeline-org"><a href="https://www.scia.net/en">SCIA (Nemetschek)</a></span>
+              <span class="timeline-loc">Leuven, Belgium · Remote</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Software Engineer, Architecture Team</h3>
+              <ul class="impact-list">
+                <li><strong>COM to gRPC + Redis migration:</strong> Designed the architectural migration of monolithic Visual C++ structural-engineering logic off legacy COM services onto <a href="https://grpc.io/docs/languages/cpp/quickstart/">gRPC</a> and <a href="https://redis.io/">Redis</a>.</li>
+                <li><strong>Cross-platform build modernization:</strong> Rebuilt the global build pipeline with CMake and vcpkg, unblocking cross-platform development on a decades-old codebase.</li>
+                <li><strong>Protocol evaluation:</strong> Led evaluation and adoption of gRPC to replace legacy internal IPC protocols.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
 
-                <div class="resume-item">
-                  <h4>Master of Engineering in Cybersecurity and Cybercrime Prevention</h4>
-                  <h5>2026 - 2027</h5>
-                  <p><em>Technical University of Sofia, Bulgaria</em></p>
-                  <p>One year, 60 ECTS, Faculty of Computer Systems and Technologies. Coursework in secure communication protocols and architectures (IPSec, TLS, PKI, Kerberos, VPN), web application security, ethical hacking, security of information systems and networks, cybersecurity policy under EU and national frameworks, digital forensics with video and audio analysis, and the legal side of cybercrime. Studied alongside full time work.</p>
-                </div>
-
-                <div class="resume-item">
-                  <h4>Bachelor of Engineering in Computer and Software Engineering</h4>
-                  <h5>2023 - 2026</h5>
-                  <p><em>Technical University of Sofia, Bulgaria</em></p>
-                  <p>Core subjects include: Programming (C, Python, Java, C++, C#), Data Structures & Algorithms, Operating Systems, Computer Architecture, Databases (incl. project work), Network Technologies, Mobile Development, Cryptographic Methods, Expert Systems, Logic Design, and High-Performance Computing. Foundation in Mathematics I–III, Physics, and Material Science.</p>
-                </div>
-                
-                <div class="resume-item">
-                  <h4>Engineering Technology studies (discontinued)</h4>
-                  <h5>2022 - 2023</h5>
-                  <p><em>Katholieke Universiteit Leuven, Belgium</em></p>
-                  <p>Multidisciplinary curriculum covering applied sciences and technical communication: Mathematics, Physics, Graphic Techniques, Management, and Engineering Project Skills. Strong emphasis on group collaboration and lab-based learning.</p>
-                </div>
-                
-                <div class="resume-item">
-                  <h4>Industrial Engineering studies (transferred)</h4>
-                  <h5>2021 - 2022</h5>
-                  <p><em>Technical University of Sofia, Bulgaria</em></p>
-                  <p>Focus on Engineering Mathematics, Physics, Mechanics, Materials Science, Electrical Engineering, and Manufacturing Processes. Built foundational understanding of technical systems and analytical modeling.</p>
-                </div>
-                
-                <div class="resume-item">
-                  <h4>Secondary Education</h4>
-                  <h5>2013 - 2021</h5>
-                  <p><em>Sofia High School of Mathematics, Bulgaria</em></p>
-                  <p>Profile: Mathematics and Informatics. Intensive training in advanced mathematics, algorithmic thinking, competitive programming, and applied computer science. Active participation in national and international contests.</p>
-                </div>
-                
-
-                <h3 class="resume-title">Courses</h3>
-
-                <div class="resume-item">
-                  <h4>C++ & Algorithms</h4>
-                  <h5>2014 - 2018</h5>
-                  <p><em>Telerik Kids Academy</em></p>
-                  <p>Hands-on programming fundamentals and problem-solving using C++. Built strong foundations in syntax, logic, and algorithmic thinking from an early age.</p>
-                </div>
-
-                <div class="resume-item">
-                  <h4>Algorithms & Data Structures</h4>
-                  <h5>2012 - 2017</h5>
-                  <p><em>Telerik Algo Academy</em></p>
-                  <p>Advanced training in algorithmic techniques including recursion, dynamic programming, graphs, and greedy algorithms. Participated in national coding competitions.</p>
-                </div>
-
-                <div class="resume-item">
-                  <h4>C#.NET</h4>
-                  <h5>2016 - 2017</h5>
-                  <p><em>Telerik Software Academy</em></p>
-                  <p>Focused on web development with ASP.NET. Covered server-side logic, MVC patterns, and RESTful services with C#.</p>
-                </div>
-
-                <div class="resume-item">
-                  <h4>Web Development</h4>
-                  <h5>2016 - 2017</h5>
-                  <p><em>Telerik Software Academy</em></p>
-                  <p>Developed full-stack web applications using Node.js, HTML, CSS, and vanilla JavaScript. Emphasized frontend-backend interaction and client-server architecture.</p>
-                </div>
-
-                <div class="resume-item">
-                  <h4>Summer Research School</h4>
-                  <h5>2016 - 2018</h5>
-                  <p><em>Bulgarian Academy of Sciences</em></p>
-                  <p>Research-focused program led by top scientists in Bulgaria. Participated in cybersecurity, AI, and systems modeling projects under academic mentorship.</p>
-                </div>
-
-                <div class="resume-item">
-                  <h4>Java Web Development</h4>
-                  <h5>2017 - 2018</h5>
-                  <p><em>Telerik School Academy</em></p>
-                  <p>Built full-stack web apps using Java and the Spring Framework. Focused on MVC architecture, dependency injection, and database connectivity.</p>
-                </div>
-
-                <div class="resume-item">
-                  <h4>SAP Geeky Camp 5.0</h4>
-                  <h5>2018</h5>
-                  <p><em>SAP</em></p>
-                  <p>Selective summer tech camp with intensive focus on algorithms, data structures, and solving real-world software engineering problems in teams.</p>
-                </div>
-
-                <h3 class="resume-title">Extra-curricular Activities</h3>
-                <div class="resume-item">
-                  <h4>Lightning Talk Speaker at <a href="https://youtu.be/iMLiv5GwQsk?t=30097" target="_blank">OpenFest</a></h4>
-                  <h5>Nov 2025</h5>
-                  <p><em>Sofia, Bulgaria</em></p>
-                  <p>Delivered a 5-minute lightning talk on leveraging C++20 coroutines (<code>co_await</code>) over unified kernel I/O queues, covering the submit/completion queue model, a coroutine-friendly async I/O API, and a thread-pool executor design - demonstrating how modern C++ enables high-throughput, low-latency I/O with synchronous-style code.</p>
-                </div>
-                <div class="resume-item">
-                  <h4>Competitor – Sofia City Team in Algorithmic Programming</h4>
-                  <h5>2013 - 2021</h5>
-                  <p><em>Sofia, Bulgaria</em></p>
-                  <p>Competed in national and international algorithmic competitions over 8 years, solving challenging problems within limited time using advanced algorithms, data structures, and analytical thinking. Won numerous awards at both levels, becoming the youngest competitor on record at age 9 and the youngest gold medalist at age 10.</p>
-                </div>
-                <div class="resume-item">
-                  <h4>Organizer – Open Doors Day</h4>
-                  <h5>2018 - 2020</h5>
-                  <p><em>Sofia High School of Mathematics</em></p>
-                  <p>Organized three annual editions of the Open Doors Day event, where 19 alumni shared their career journeys post-graduation. Coordinated all logistics and communication with guest speakers, created the event schedule, and set up the server infrastructure for live streaming and online attendance.</p>
-                </div>
-                <div class="resume-item">
-                  <h4>Web Developer</h4>
-                  <h5>2016 - 2019</h5>
-                  <p><em>Project "Testrain"</em></p>
-                  <p>Developed the web interface for an experimental platform simulating emotional response theory based on Silvan Tomkins' work. Contributed to the visualization and interaction layer of the research tool used in academic experiments.</p>
-                </div>
-                <div class="resume-item">
-                  <h4>Student Mentor</h4>
-                  <h5>2017 - 2018</h5>
-                  <p><em>Coder Dojo Bulgaria (organized by Telerik Academy)</em></p>
-                  <p>Volunteered as a mentor guiding young learners (“Ninjas”) through basic programming concepts. Assisted them in building small personal projects, encouraged curiosity, and provided support during hands-on coding sessions.</p>
-                </div>
-                <h3 class="resume-title">Awards</h3>
-                <div class="resume-item">
-                    <h4>1st place among university teams in the cybersecurity hackathon "Big SCHWARZ Interlude"</h4>
-                    <h5>2025</h5>
-                    <p><em>Sofia, Bulgaria</em></p>
-                </div>
-                <div class="resume-item">
-                    <h4>Runner-up in President's awards "John Atanasov"</h4>
-                    <h5>2019</h5>
-                    <p><em>Sofia, Bulgaria</em></p>
-                </div>
-                <div class="resume-item">
-                    <h4>Top 10 in International Entrepreneurship Competition with the startup "Headstarter"</h4>
-                    <h5>2019</h5>
-                    <p><em>Ljubljana, Slovenia</em></p>
-                </div>
-                <div class="resume-item">
-                    <h4>1st place in National Entrepreneurship Competition with the startup "Headstarter"</h4>
-                    <h5>2019</h5>
-                    <p><em>Sofia, Bulgaria</em></p>
-                </div>
-                <div class="resume-item">
-                    <h4>Bronze medal in International Competition in Algorithmic Programming "John Atanasov"</h4>
-                    <h5>2017</h5>
-                    <p><em>Shumen, Bulgaria</em></p>
-                </div>
-          </div>
-          <div class="col-lg-6">
-                <h3 class="resume-title">Professional Experience</h3>
-                <div class="resume-item">
-                    <h4>Senior C++ Software Engineer</h4>
-                    <h5>July 2025 - Present</h5>
-                    <p><em>Acronis, Sofia, Bulgaria</em></p>
-                    <ul>
-                    <li>Led a team of 4 to design and ship the Disaster Recovery (DR) engine for Cyber Frame and VHI, enabling natively integrated, secure IaaS resilience across 31 production data centers.</li>
-                    <li>Orchestrated licensing synchronization with Virtuozzo's Key Admin API, aligning complex feature requirements with backend capabilities to ensure predictable, ingress-free infrastructure pricing.</li>
-                    <li>Engineered high-performance C++ modules for data serialization and integrity, integrating with Golang microservices optimized to handle multi-terabyte Kubernetes clusters per user, meeting core scalability targets for next-generation backup operations.</li>
-                    <li>Implemented the <a href="https://github.com/cyberfabric/cyber-pilot" target="_blank">cyber-pilot</a> SDLC kit to drive AI-adoption within internal projects, streamlining the development lifecycle from business requirement analysis to low-level implementation.</li>
-                    </ul>
-                </div>
-                <div class="resume-item">
-                    <h4>Software Engineer</h4>
-                    <h5>July 2023 - July 2025</h5>
-                    <p><em>Chaos Group, Sofia, Bulgaria</em></p>
-                    <ul>
-                        <li>Achieved 5x viewport speedup by re-engineering point-cloud transformations using <a href="https://github.com/xtensor-stack/xsimd" target="_blank">xsimd</a> for cross-platform SIMD abstraction (SSE/AVX-512).</li>
-                        <li>Architected and open-sourced the <a href="https://github.com/ChaosGroup/sketchup-cpp-api" target="_blank">sketchup-cpp-api</a> library to standardize plugin stability and eliminate cross-process memory corruption.</li>
-                        <li>Refactored rendering subsystems for thread safety and cache locality, eliminating high-frequency crashes across varied hardware and scene scales.</li>
-                    </ul>
-                </div>
-                <div class="resume-item">
-                    <h4>Software Architect</h4>
-                    <h5>September 2022 - July 2023</h5>
-                    <p><em>SCIA, Leuven, Belgium</em></p>
-                    <ul>
-                        <li>Designed the migration of monolithic Visual C++ logic from legacy COM services to a modern <a href="https://grpc.io/docs/languages/cpp/quickstart/" target="_blank">gRPC</a> and <a href="https://redis.io/" target="_blank">Redis</a>-based architecture.</li>
-                        <li>Modernized the global build system using CMake and vcpkg, unblocking cross-platform development for legacy structural engineering software.</li>
-                        <li>Directed the evaluation and adoption of gRPC to replace aging internal protocols, ensuring long-term system scalability and interoperability.</li>
-                    </ul>
-                </div>
-                <div class="resume-item">
-                    <h4>C++ Back-end Engineer</h4>
-                    <h5>June 2022 - September 2022</h5>
-                    <p><em>PokerStars, Sofia, Bulgaria</em></p>
-                    <ul>
-                        <li>Developed real-time limit-checking engines for a global platform peaking at 55,000+ concurrent players.</li>
-                        <li>Implemented backend logic for localized regulatory compliance and addiction prevention across multiple international jurisdictions.</li>
-                        <li>Engineered high-availability promotional systems with zero-tolerance for database inconsistency or latency in transaction-heavy environments.</li>
-                    </ul>
-                </div>
-                <div class="resume-item">
-                    <h4>Full Stack Engineer</h4>
-                    <h5>2021 - 2022</h5>
-                    <p><em>VMware, Sofia, Bulgaria</em></p>
-                    <ul>
-                        <li>Optimized Solution Builder SQL queries, reducing execution from 30s to 1.5s and resolving systemic deadlocks for thousands of users.</li>
-                        <li>Delivered Spring Boot/Angular features for enterprise service bundling, managing complex role-pairing and automated quote generation.</li>
-                        <li>Acted as the primary technical resource for front-end performance and styling, mentoring the team on UI best practices and modular Angular components.</li>
-                    </ul>
-                </div>
-                <div class="resume-item">
-                    <h4>C++ Software Developer</h4>
-                    <h5>May 2019 - September 2019</h5>
-                    <p><em>Codix, Sofia, Bulgaria</em></p>
-                    <ul>
-                        <li>Developed core financial modules including lending, factoring, and debt collection for 9 international Tier-1 banking and financial institutions.</li>
-                        <li>Maintained and extended high-stakes C++ "night jobs" and background processing services, ensuring data integrity for global financial close cycles.</li>
-                        <li>Implemented 100+ feature extensions within a shared codebase, balancing client-specific requirements with a unified product architecture.</li>
-                    </ul>
-                </div>
-                <div class="resume-item">
-                <h4>Technical Trainer</h4>
-                <h5>2017</h5>
-                <p><em>Software University, Sofia, Bulgaria</em></p>
-                <ul>
-                    <li>Delivered Python programming lectures to a diverse group of learners, including working professionals retraining for software roles.</li>
-                    <li>Covered foundational topics such as syntax, control flow, functions, data structures, and OOP principles.</li>
-                    <li>Led live coding sessions, assigned practical exercises and homework, and evaluated performance through final exams.</li>
-                    <li>Adapted teaching style to accommodate varying experience levels and professional backgrounds.</li>
+        <details class="expand-block">
+          <summary>Earlier roles, 2017 to 2022 (PokerStars, VMware, Codix, SoftUni)</summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-date">Jul 2022 - Oct 2022</span>
+                <span class="timeline-org"><a href="https://careers.flutterinternational.com/our-brands/pokerstars/">PokerStars</a></span>
+                <span class="timeline-loc">Sofia, Bulgaria · Full-time</span>
+              </div>
+              <div class="timeline-body">
+                <h3>C++ Back-end Developer</h3>
+                <ul class="impact-list">
+                  <li>Worked on distributed backend C++ serving 55,000+ concurrent users where correctness is a regulatory requirement.</li>
+                  <li>Built a shared rules engine for jurisdiction-specific legal limits so launching a new market meant configuration instead of a code fork.</li>
                 </ul>
-                </div>
+              </div>
+            </li>
 
-                <h3 class="resume-title">Publications</h3>
-                <div class="resume-item">
-                <h4>Optimizing Asynchronous Event Dispatch in Modern C++ Publish/Subscribe Systems</h4>
-                <h5>Nov 2025</h5>
-                <p><em>TELECOM 2025, Sofia, Bulgaria</em></p>
-                <p>DOI: <a href="https://doi.org/10.1109/TELECOM66943.2025.11304088" target="_blank">10.1109/TELECOM66943.2025.11304088</a><br>
-                Full text available at <a href="https://doi.org/10.1109/TELECOM66943.2025.11304088" target="_blank">IEEE Xplore</a></p>
-                </div>
-                <div class="resume-item">
-                <h4>Modern C++ Publish/Subscribe Pattern: Design, Challenges, and Implementation</h4>
-                <h5>Nov 2023 - Nov 2024</h5>
-                <p><em>2025 60th International Scientific Conference on Information, Communication and Energy Systems and Technologies (ICEST), Ohrid, North Macedonia</em></p>
-                <p>DOI: <a href="https://doi.org/10.1109/ICEST66328.2025.11098436" target="_blank">10.1109/ICEST66328.2025.11098436</a><br>
-                Full text available at <a href="https://doi.org/10.1109/ICEST66328.2025.11098436" target="_blank">IEEE Xplore</a></p>
-                </div>
-                <div class="resume-item">
-                <h4>Matching Text from Start to Finish Against Multiple Regular Expressions</h4>
-                <h5>Nov 2023 - Nov 2024</h5>
-                <p><em>32nd National Conference with International Participation (TELECOM), Sofia, Bulgaria</em></p>
-                <p>DOI: <a href="https://doi.org/10.1109/TELECOM63374.2024.10812214" target="_blank">10.1109/TELECOM63374.2024.10812214</a><br>
-                Full text available at <a href="https://doi.org/10.1109/TELECOM63374.2024.10812214" target="_blank">IEEE Xplore</a></p>
-                </div>
-                <div class="resume-item">
-                <h4>An Analytical Outlook towards Digital Training Security Transformations</h4>
-                <h5>Nov 2016 - Nov 2017</h5>
-                <p><em>ICAICTSEE-2017, UNWE, Sofia, Bulgaria</em></p>
-                <p>DOI: <a href="https://doi.org/10.13140/RG.2.2.20333.28645" target="_blank">10.13140/RG.2.2.20333.28645</a><br>
-                Project: Modelling &amp; Forecasting of Future Cyber Challenges in Mixed Realities<br>
-                Full text available at <a href="https://www.researchgate.net/publication/326246938_An_Analytical_Outlook_towards_Digital_Training_Security_Transformations" target="_blank">ResearchGate</a></p>
-                </div>
+            <li class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-date">Jun 2021 - Jul 2022</span>
+                <span class="timeline-org"><a href="https://www.vmware.com/">VMware</a></span>
+                <span class="timeline-loc">Sofia, Bulgaria · Full-time</span>
+              </div>
+              <div class="timeline-body">
+                <h3>Full-stack Developer</h3>
+                <ul class="impact-list">
+                  <li>Cut Solution Builder SQL execution from 30 seconds to 1.5 seconds and resolved systemic deadlocks affecting thousands of users.</li>
+                  <li>Built Spring Boot and Angular features for enterprise service bundling, role pairing, and automated quote generation; mentored the team on front-end performance.</li>
+                </ul>
+              </div>
+            </li>
 
-                <h3 class="resume-title">Entrepreneurship</h3>
-                <div class="resume-item">
-                    <h4>Web Developer and Co-founder</h4>
-                    <h5>2018 - Present</h5>
-                    <p><em>Headstarter, Sofia, Bulgaria</em></p>
-                    <p>Headstarter is an online platform that connects young people with the business. Everyone can find an internship or job position on the platform that saatisfies their desires and interests. The goals are to help studets choose their professional paths, get acquainted with the workers in their area, and gain experience.</p>
-                </div>
-                <div class="resume-item">
-                    <h4>Web developer and Founder</h4>
-                    <h5>2016 - 2019</h5>
-                    <p><em>TechEdu++, Sofia, Bulgaria</em></p>
-                    <p>The core aim of the project is to create an online learning management system that combines the best practices in organizing trainings so that it will be interesting, useful, and much more easier for the students.</p>
-                </div>
-            </div>
-        </div>
+            <li class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-date">May 2019 - Sep 2019</span>
+                <span class="timeline-org"><a href="https://www.codix.eu/en">Codix</a></span>
+                <span class="timeline-loc">Sofia, Bulgaria · Part-time</span>
+              </div>
+              <div class="timeline-body">
+                <h3>C++ Software Developer</h3>
+                <ul class="impact-list">
+                  <li>First employment contract at age 16. Built core lending, factoring, and debt-collection modules plus 100+ extensions for 9 international Tier-1 financial institutions.</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-date">Jan 2017 - Jul 2017</span>
+                <span class="timeline-org"><a href="https://softuni.bg/trainings/1655/python-basics-may-2017">Software University</a></span>
+                <span class="timeline-loc">Sofia, Bulgaria · Lecturer</span>
+              </div>
+              <div class="timeline-body">
+                <h3>Technical Trainer (Python)</h3>
+                <ul class="impact-list">
+                  <li>Taught Python Basics and Fundamentals to mixed groups including working professionals retraining into software development, covering live coding, homework, and exams.</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </details>
       </div>
-    </section><!-- End Resume Section -->
+    </section>
 
-    <!-- ======= Portfolio Section =======
-    <section id="portfolio" class="portfolio section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Portfolio</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+    <section id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">02 / Systems &amp; open source</span>
+            <h2 id="work-title">Beneath the abstraction</h2>
+          </div>
+          <p>Building the C++ libraries and kernel-facing layers I wish existed out of the box: unified async I/O, compile-time schemas, and type-checked database queries.</p>
         </div>
 
-        <div class="row">
-          <div class="col-lg-12 d-flex justify-content-center" data-aos="fade-up" data-aos-delay="100">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-app">App</li>
-              <li data-filter=".filter-card">Card</li>
-              <li data-filter=".filter-web">Web</li>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="card-top">
+              <h3>Coroute / WebFrame++</h3>
+              <span class="project-meta">2017 - Present</span>
+            </div>
+            <p>Cross-platform C++20 web framework with a coroutine I/O scheduler, lock-free queues, and a unified async API over IOCP, io_uring, and kqueue. Earlier Windows/Linux benchmarks measured 750k to 1.2M req/s (workload-dependent; part of a patent application).</p>
+<pre class="code-snippet"><span class="cm">// Same source across Windows, Linux, macOS</span>
+app.get(<span class="kw">"/"</span>, [](Request&amp; req) -&gt; Task {
+  <span class="kw">co_await</span> io::read(req.socket, buf);
+  <span class="cm">// IOCP | io_uring | kqueue</span>
+});</pre>
+            <ul class="tag-row">
+              <li>C++20 Coroutines</li>
+              <li>Async I/O</li>
+              <li>HTTP</li>
             </ul>
-          </div>
+            <div class="card-footer">
+              <a href="https://github.com/Alex-Tsvetanov/WebFrame">Source on GitHub</a>
+              <span class="mono">-></span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <h3>Compile-time ORM</h3>
+              <span class="project-meta">B.Eng. Thesis · 2026</span>
+            </div>
+            <p>A C++23 ORM that encodes relational queries directly in the type system so structural mismatches fail at compile time instead of production. Supports typed fields, joins, parameter binding, SQLite, and mock backends.</p>
+<pre class="code-snippet"><span class="kw">constexpr auto</span> query = orm::select(
+  orm::field&lt;&amp;User::id&gt;,
+  orm::field&lt;&amp;User::name&gt;
+).where(orm::eq&lt;&amp;User::active&gt;);
+<span class="cm">// Checked before the binary ships</span></pre>
+            <ul class="tag-row">
+              <li>C++23</li>
+              <li>Typed Queries</li>
+              <li>SQLite</li>
+            </ul>
+            <div class="card-footer">
+              <a href="https://github.com/cpp-for-everything/ORM">Source on GitHub</a>
+              <span class="mono">-></span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <h3>Compile-time Protobuf</h3>
+              <span class="project-meta">Compile-time C++</span>
+            </div>
+            <p>Schema parsing, static reflection, and serialization directly inside the C++ compiler, removing external codegen friction and binding wire formats tightly to C++ types.</p>
+<pre class="code-snippet"><span class="kw">message</span> Person {
+  string name = 1;
+  int32  id   = 2;
+}
+<span class="cm">// Schema parsed directly into C++ types</span></pre>
+            <ul class="tag-row">
+              <li>Static Reflection</li>
+              <li>Protobuf</li>
+              <li>Type Safety</li>
+            </ul>
+            <div class="card-footer">
+              <a href="https://github.com/Alex-Tsvetanov/Compile-time-Protobuf">Source on GitHub</a>
+              <span class="mono">-></span>
+            </div>
+          </article>
         </div>
 
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="200">
+        <div class="secondary-projects">
+          <article class="secondary-project">
+            <h3><span>sketchup-cpp-api</span><span class="year">Chaos Group · OSS</span></h3>
+            <p>Type-safe C++ wrapper over SketchUp's Ruby API. Moved V-Ray boundary errors from customer runtime crashes into compile-time checks. Open-sourced by Chaos. <a href="https://github.com/ChaosGroup/sketchup-cpp-api">Repository</a></p>
+          </article>
 
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>App 1</h4>
-                <p>App</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 1"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
+          <article class="secondary-project">
+            <h3><span>ngtcp2 &amp; MariaDB Connector/C</span><span class="year">Upstream OSS</span></h3>
+            <p>Upstream open-source contributions in the QUIC transport and database-client ecosystems, working directly on protocol and C/C++ client boundaries. <a href="https://github.com/Alex-Tsvetanov">GitHub profile</a></p>
+          </article>
 
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid" alt="" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>Web 3</h4>
-                <p>Web</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-2.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
+          <article class="secondary-project">
+            <h3><span>Headstarter</span><span class="year">2018 - 2022</span></h3>
+            <p>Co-founded a high-school startup in Sofia connecting students with internships and jobs (~600 students, ~200 postings by Sep 2019). 1st place at Teenovator national competition and Top 10 at Best Youth Startup 2019 in Ljubljana. <a href="https://github.com/Headstarter/">Organization</a></p>
+          </article>
 
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-3.jpg" class="img-fluid" alt="" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>App 2</h4>
-                <p>App</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 2"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-4.jpg" class="img-fluid" alt="" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>Card 2</h4>
-                <p>Card</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-4.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-5.jpg" class="img-fluid" alt="" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>Web 2</h4>
-                <p>Web</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-5.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 2"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-6.jpg" class="img-fluid" alt="" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>App 3</h4>
-                <p>App</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 3"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-7.jpg" class="img-fluid" alt="" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>Card 1</h4>
-                <p>Card</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 1"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt="" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>Card 3</h4>
-                <p>Card</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 3"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-9.jpg" class="img-fluid" alt="" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>Web 3</h4>
-                <p>Web</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
+          <article class="secondary-project">
+            <h3><span>TechEdu++</span><span class="year">2016 - 2019</span></h3>
+            <p>Built an informatics learning management system with custom courses and video lessons, adopted in teaching at Sofia High School of Mathematics. <a href="https://github.com/TechEducationPlusPlus">Organization</a></p>
+          </article>
         </div>
-
       </div>
-    </section> End Portfolio Section -->
-
-    <!-- ======= Services Section =======
-    <section id="services" class="services">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Services</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="row">
-
-          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="100">
-            <div class="icon-box iconbox-blue">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,521.0016835830174C376.1290562159157,517.8887921683347,466.0731472004068,529.7835943286574,510.70327084640275,468.03025145048787C554.3714126377745,407.6079735673963,508.03601936045806,328.9844924480964,491.2728898941984,256.3432110539036C474.5976632858925,184.082847569629,479.9380746630129,96.60480741107993,416.23090153303,58.64404602377083C348.86323505073057,18.502131276798302,261.93793281208167,40.57373210992963,193.5410806939664,78.93577620505333C130.42746243093433,114.334589627462,98.30271207620316,179.96522072025542,76.75703585869454,249.04625023123273C51.97151888228291,328.5150500222984,13.704378332031375,421.85034740162234,66.52175969318436,486.19268352777647C119.04800174914682,550.1803526380478,217.28368757567262,524.383925680826,300,521.0016835830174"></path>
-                </svg>
-                <i class="bx bxl-dribbble"></i>
-              </div>
-              <h4><a href="">Lorem Ipsum</a></h4>
-              <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0" data-aos="zoom-in" data-aos-delay="200">
-            <div class="icon-box iconbox-orange ">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,582.0697525312426C382.5290701553225,586.8405444964366,449.9789794690241,525.3245884688669,502.5850820975895,461.55621195738473C556.606425686781,396.0723002908107,615.8543463187945,314.28637112970534,586.6730223649479,234.56875336149918C558.9533121215079,158.8439757836574,454.9685369536778,164.00468322053177,381.49747125262974,130.76875717737553C312.15926192815925,99.40240125094834,248.97055460311594,18.661163978235184,179.8680185752513,50.54337015887873C110.5421016452524,82.52863877960104,119.82277516462835,180.83849132639028,109.12597500060166,256.43424936330496C100.08760227029461,320.3096726198365,92.17705696193138,384.0621239912766,124.79988738764834,439.7174275375508C164.83382741302287,508.01625554203684,220.96474134820875,577.5009287672846,300,582.0697525312426"></path>
-                </svg>
-                <i class="bx bx-file"></i>
-              </div>
-              <h4><a href="">Sed Perspiciatis</a></h4>
-              <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0" data-aos="zoom-in" data-aos-delay="300">
-            <div class="icon-box iconbox-pink">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,541.5067337569781C382.14930387511276,545.0595476570109,479.8736841581634,548.3450877840088,526.4010558755058,480.5488172755941C571.5218469581645,414.80211281144784,517.5187510058486,332.0715597781072,496.52539010469104,255.14436215662573C477.37192572678356,184.95920475031193,473.57363656557914,105.61284051026155,413.0603344069578,65.22779650032875C343.27470386102294,18.654635553484475,251.2091493199835,5.337323636656869,175.0934190732945,40.62881213300186C97.87086631185822,76.43348514350839,51.98124368387456,156.15599469081315,36.44837278890362,239.84606092416172C21.716077023791087,319.22268207091537,43.775223500013084,401.1760424656574,96.891909868211,461.97329694683043C147.22146801428983,519.5804099606455,223.5754009179313,538.201503339737,300,541.5067337569781"></path>
-                </svg>
-                <i class="bx bx-tachometer"></i>
-              </div>
-              <h4><a href="">Magni Dolores</a></h4>
-              <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4" data-aos="zoom-in" data-aos-delay="100">
-            <div class="icon-box iconbox-yellow">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,503.46388370962813C374.79870501325706,506.71871716319447,464.8034551963731,527.1746412648533,510.4981551193396,467.86667711651364C555.9287308511215,408.9015244558933,512.6030010748507,327.5744911775523,490.211057578863,256.5855673507754C471.097692560561,195.9906835881958,447.69079081568157,138.11976852964426,395.19560036434837,102.3242989838813C329.3053358748298,57.3949838291264,248.02791733380457,8.279543830951368,175.87071277845988,42.242879143198664C103.41431057327972,76.34704239035025,93.79494320519305,170.9812938413882,81.28167332365135,250.07896920659033C70.17666984294237,320.27484674793965,64.84698225790005,396.69656628748305,111.28512138212992,450.4950937839243C156.20124167950087,502.5303643271138,231.32542653798444,500.4755392045468,300,503.46388370962813"></path>
-                </svg>
-                <i class="bx bx-layer"></i>
-              </div>
-              <h4><a href="">Nemo Enim</a></h4>
-              <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4" data-aos="zoom-in" data-aos-delay="200">
-            <div class="icon-box iconbox-red">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,532.3542879108572C369.38199826031484,532.3153073249985,429.10787420159085,491.63046689027357,474.5244479745417,439.17860296908856C522.8885846962883,383.3225815378663,569.1668002868075,314.3205725914397,550.7432151929288,242.7694973846089C532.6665558377875,172.5657663291529,456.2379748765914,142.6223662098291,390.3689995646985,112.34683881706744C326.66090330228417,83.06452184765237,258.84405631176094,53.51806209861945,193.32584062364296,78.48882559362697C121.61183558270385,105.82097193414197,62.805066853699245,167.19869350419734,48.57481801355237,242.6138429142374C34.843463184063346,315.3850353017275,76.69343916112496,383.4422959591041,125.22947124332185,439.3748458443577C170.7312796277747,491.8107796887764,230.57421082200815,532.3932930995766,300,532.3542879108572"></path>
-                </svg>
-                <i class="bx bx-slideshow"></i>
-              </div>
-              <h4><a href="">Dele Cardo</a></h4>
-              <p>Quis consequatur saepe eligendi voluptatem consequatur dolor consequuntur</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4" data-aos="zoom-in" data-aos-delay="300">
-            <div class="icon-box iconbox-teal">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,566.797414625762C385.7384707136149,576.1784315230908,478.7894351017131,552.8928747891023,531.9192734346935,484.94944893311C584.6109503024035,417.5663521118492,582.489472248146,322.67544863468447,553.9536738515405,242.03673114598146C529.1557734026468,171.96086150256528,465.24506316201064,127.66468636344209,395.9583748389544,100.7403814666027C334.2173773831606,76.7482773500951,269.4350130405921,84.62216499799875,207.1952322260088,107.2889140133804C132.92018162631612,134.33871894543012,41.79353780512637,160.00259165414826,22.644507872594943,236.69541883565114C3.319112789854554,314.0945973066697,72.72355303640163,379.243833228382,124.04198916343866,440.3218312028393C172.9286146004772,498.5055451809895,224.45579914871206,558.5317968840102,300,566.797414625762"></path>
-                </svg>
-                <i class="bx bx-arch"></i>
-              </div>
-              <h4><a href="">Divera Don</a></h4>
-              <p>Modi nostrum vel laborum. Porro fugit error sit minus sapiente sit aspernatur</p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section> End Services Section -->
-
-    <!-- ======= Testimonials Section ======= -->
-    <section id="testimonials" class="testimonials section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Testimonials</h2>
-        </div>
-
-        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-          <div class="swiper-wrapper">
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/zlatogor.minchev.jpg" class="testimonial-img" alt="" loading="lazy" decoding="async">
-                <h3>Assoc. Prof. Zlatogor Minchev</h3>
-                <h4>JTSAC Director at IICT-BAS</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  While in high school, Alex's interests focused on AI and Society 5.0. His innovative thinking led us to include him in a specialized young researchers' team for our studies on "Society 5.0 towards 2030". His AI results were further extended for a virtual teacher, providing a visionary outlook for the future of smart education. Alex is a fast-progressing and highly innovative researcher.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/noel.warren.jpg" class="testimonial-img" alt="" loading="lazy" decoding="async">
-                <h3>Noel Warren</h3>
-                <h4>Senior Software Developer at Chaos</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Alex consistently demonstrates outstanding technical
-                  skills and a fearless approach to complex challenges.
-                  During our time together, he was instrumental in implementing
-                  key features and driving significant infrastructure improvements,
-                  directly contributing to the success and stability of our projects. <br />
-                  Any team would be lucky to have him.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/jan.jpeg" class="testimonial-img" alt="" loading="lazy" decoding="async">
-                <h3>Jan Stříteský</h3>
-                <h4>Lead Software Architect at SCIA</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Alex has been working for SCIA for a short time. However, as we were working very closely, I had the opportunity to get to know him well. <br />
-                  As part of Architecture team, whose main responsibility was to prototype and introduce innovations, he exceled as being fast learner. No matter which technology we picked (gRPC, Redis, vcpkg), he was always able to quickly learn it and directly build a fully functional prototype. And that was never easy as he needed to often combine tens of years old code with recent technology that was often not even suitable for our target platform. <br />
-                  In relation to this, I must mention his other excellent quality and that is troubleshooting. He was always able to find out the root cause of the issue and produce not just one, but multiple solutions that can fix the problem. He was also able to summarize what are the pros and cons of different approaches. <br />
-                  Although Alex is still noticeably young, he was able to gain not only extensive technology knowledge, but also career-gained skills such as analytical thinking, scrum practices or communication skills. I'm sure he can be a great fit for any company where innovation is taken seriously and out-of-the-box thinking is supported.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/nakov.jpg" class="testimonial-img" alt="" loading="lazy" decoding="async">
-                <h3>Svetlin Nakov</h3>
-                <h4>Co-Founder &amp; Innovation and Inspiration Manager at SoftUni</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Alex and I met during the "Softuniada" coding contest where he demonstrated his technical skills in software development, high energy and keen attitude. Later, I hired him to teach a Python course to my students. I believe that Alex is a dedicated and strong developer with deep technical expertise and a serious attitude. He would be an asset to any tech team.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/irina.drencheva.jpeg" class="testimonial-img" alt="" loading="lazy" decoding="async">
-                <h3>Irina Drencheva</h3>
-                <h4>Software Development Manager at Codix</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Alex worked in my team for several months while he was still student at the Sofia High School of Mathematics. He is an excellent software developer having deep knowledge in math and algorithms and excellent time management skills who consistently gave 100 percent effort to the team.<br />
-                  I'm grateful to know and have worked with Alex and highly recommend him to any company.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="swiper-pagination"></div>
-        </div>
-
-      </div>
-    </section><!-- End Testimonials Section -->
-
-    <!-- ======= Contact Section =======
-    <section id="contact" class="contact">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-        </div>
-
-        <div class="row mt-1">
-
-          <div class="col-lg-4">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>A108 Adam Street, New York, NY 535022</p>
-              </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>info@example.com</p>
-              </div>
-
-              <div class="phone">
-                <i class="bi bi-phone"></i>
-                <h4>Call:</h4>
-                <p>+1 5589 55488 55s</p>
-              </div>
-
-            </div>
-
-          </div>
-
-          <div class="col-lg-8 mt-5 mt-lg-0">
-
-            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
-              <div class="row">
-                <div class="col-md-6 form-group">
-                  <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
-                </div>
-                <div class="col-md-6 form-group mt-3 mt-md-0">
-                  <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
-                </div>
-              </div>
-              <div class="form-group mt-3">
-                <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
-              </div>
-              <div class="form-group mt-3">
-                <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
-              </div>
-              <div class="my-3">
-                <div class="loading">Loading</div>
-                <div class="error-message"></div>
-                <div class="sent-message">Your message has been sent. Thank you!</div>
-              </div>
-              <div class="text-center"><button type="submit">Send Message</button></div>
-            </form>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section> End Contact Section -->
-
-
-    <section class="profile-facts" aria-labelledby="profile-facts-title">
-      <h2 id="profile-facts-title">Alex Tsvetanov: engineering &amp; research</h2>
-      <p>I’m Alex Tsvetanov (Алекс Цветанов), a senior C++ engineer, researcher and educator in Sofia, Bulgaria. I work on concurrency, asynchronous I/O, distributed systems and compile-time programming.</p>
-      <h3>What do I build?</h3>
-      <p><a href="https://github.com/Alex-Tsvetanov/WebFrame">Coroute / WebFrame++</a> explores coroutine-based web serving and cross-platform I/O. <a href="https://github.com/Alex-Tsvetanov/Compile-time-Protobuf">Compile-time Protobuf</a> explores schema parsing and serialization in C++. My <a href="https://github.com/cpp-for-everything/ORM">C++ ORM bachelor’s thesis</a> checks query structure at compile time.</p>
-      <h3>Where can I find the evidence?</h3>
-      <p>See the repositories above for code and project documentation, and my <a href="/preview/#talks">publications and recorded technical talks</a> for research context. I completed a B.Eng. in Computer and Software Engineering at the Technical University of Sofia in 2026.</p>
-      <h3>How can we connect?</h3>
-      <p>Find me on <a href="https://www.linkedin.com/in/alex-tsvetanov/">LinkedIn</a> or <a href="https://github.com/Alex-Tsvetanov/">GitHub</a>, or <a href="mailto:alex_tsvetanov_2002@abv.bg">email me about engineering, research or speaking</a>.</p>
-      <p class="profile-utility"><a href="/preview/">Explore the redesigned portfolio</a> · <a href="/privacy.html">Privacy &amp; analytics</a> · <button type="button" data-analytics-settings hidden>Analytics preferences</button></p>
     </section>
-  </main><!-- End #main -->
 
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <h3>Alex Tsvetanov</h3>
-      <p>Software Engineer | Entrepreneur<br>Coder of worlds</p>
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/alex-tsvetanov/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        <a href="https://github.com/alex-tsvetanov/" class="github"><i class="bx bxl-github"></i></a>
-        <a href="https://twitter.com/coder_of_worlds" class="twitter"><i class="bx bxl-twitter"></i></a>
-        <a href="https://www.facebook.com/alex.tsvetanov.2002" class="facebook"><i class="bx bxl-facebook"></i></a>
-        <a href="https://www.instagram.com/tsvetanov__alex/" class="instagram"><i class="bx bxl-instagram"></i></a>
+    <section class="band" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">03 / Standards, papers &amp; talks</span>
+            <h2 id="research-title">Research, standards, and teaching</h2>
+          </div>
+          <p>Understanding a system deeply is half the work. Publishing benchmarks, speaking in public, and contributing to the ISO C++ standard is how that work stays honest.</p>
+        </div>
+
+        <div class="wg21-banner">
+          <div>
+            <h3>ISO/IEC JTC 1/SC 22/WG 21 (C++ Standards Committee)</h3>
+            <p>Active member via the Bulgarian Institute for Standardization (BDS Technical Committee 57 "Information and Communication Technologies"), representing the Technical University of Sofia on C++ and European ICT standardization.</p>
+          </div>
+          <span class="wg21-badge">ISO/IEC 14882 · BDS TC 57</span>
+        </div>
+
+        <figure class="stage-figure">
+          <img src="assets/brand/openfest-2025-1600.webp" srcset="assets/brand/openfest-2025-960.webp 960w, assets/brand/openfest-2025-1600.webp 1600w" sizes="(min-width: 74rem) 74rem, 100vw" alt="Alex Tsvetanov presenting C++20 talks to the Kernel at OpenFest 2025 in Sofia" width="1600" height="900" loading="lazy" decoding="async">
+          <figcaption>
+            <span>OpenFest 2025, Sofia: "C++20 talks to the Kernel: Coroutines over Unified I/O Queues"</span>
+            <a href="https://youtu.be/iMLiv5GwQsk?t=30091">Watch recording</a>
+          </figcaption>
+        </figure>
+
+        <div class="research-columns">
+          <div>
+            <h3>Peer-reviewed publications (4)</h3>
+            <div class="entry-list">
+              <a class="entry-link" href="https://doi.org/10.1109/TELECOM66943.2025.11304088">
+                <span class="entry-date">Nov 2025 · IEEE TELECOM, Sofia · Solo author</span>
+                <strong>Optimizing Asynchronous Event Dispatch in Modern C++ Publish/Subscribe Systems</strong>
+                <span class="entry-sub">DOI: 10.1109/TELECOM66943.2025.11304088</span>
+              </a>
+              <a class="entry-link" href="https://doi.org/10.1109/ICEST66328.2025.11098436">
+                <span class="entry-date">Jun 2025 · IEEE ICEST, Ohrid</span>
+                <strong>Modern C++ Publish/Subscribe Pattern: Design, Challenges, and Implementation</strong>
+                <span class="entry-sub">With Assoc. Prof. Ivan Stankov, Ph.D. · DOI: 10.1109/ICEST66328.2025.11098436</span>
+              </a>
+              <a class="entry-link" href="https://doi.org/10.1109/TELECOM63374.2024.10812214">
+                <span class="entry-date">Nov 2024 · IEEE TELECOM, Sofia</span>
+                <strong>Matching Text from Start to Finish Against Multiple Regular Expressions</strong>
+                <span class="entry-sub">With Assoc. Prof. Ivan Stankov, Ph.D. · DOI: 10.1109/TELECOM63374.2024.10812214</span>
+              </a>
+              <a class="entry-link" href="https://doi.org/10.13140/RG.2.2.20333.28645">
+                <span class="entry-date">Nov 2017 · ICAICTSEE, Sofia</span>
+                <strong>An Analytical Outlook towards Digital Training Security Transformations</strong>
+                <span class="entry-sub">With Z. Minchev, L. Boyanov, A. Georgiev · DOI: 10.13140/RG.2.2.20333.28645</span>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3>Conference &amp; community talks (4)</h3>
+            <div class="entry-list">
+              <div class="entry-link">
+                <span class="entry-date">Oct 2026 · DEV.BG C/C++ User Group</span>
+                <strong><a href="https://dev.bg/event/asinhronno-i-o-s-c-20-korutini-edin-api-vurhu-epoll-kqueue-iocp-i-io_uring/">Async I/O with C++20 coroutines: one API over epoll, kqueue, IOCP and io_uring</a></strong>
+                <span class="entry-sub">Readiness vs. completion kernel models, buffer lifetime in coroutine frames, live IOCP + io_uring demo. <a href="https://github.com/Alex-Tsvetanov/async-io-cpp20-coroutines">Slides &amp; code</a></span>
+              </div>
+              <a class="entry-link" href="https://youtu.be/iMLiv5GwQsk?t=30091">
+                <span class="entry-date">Nov 2025 · OpenFest, Sofia</span>
+                <strong>C++20 talks to the Kernel: Coroutines over Unified I/O Queues</strong>
+                <span class="entry-sub">Submit/completion queue model, coroutine async API, and thread-pool executor design.</span>
+              </a>
+              <a class="entry-link" href="https://youtu.be/EjGf3FXAsNA?t=23703">
+                <span class="entry-date">Nov 2024 · OpenFest, Sofia</span>
+                <strong>sketchup-cpp-api: Compile-time Safety over a Dynamic API</strong>
+                <span class="entry-sub">How Chaos open-sourced a C++ interface eliminating runtime Ruby integration bugs.</span>
+              </a>
+              <a class="entry-link" href="https://youtu.be/EjGf3FXAsNA?t=23437">
+                <span class="entry-date">Nov 2024 · OpenFest, Sofia</span>
+                <strong>WebFrame++: Minimizing Thread Overhead Under Variable Load</strong>
+                <span class="entry-sub">Scheduling and concurrency trade-offs in a custom C++ web server.</span>
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="copyright">
-        &copy; Copyright <strong><span>Alex Tsvetanov</span></strong>. All Rights Reserved
+    </section>
+
+    <section id="method" aria-labelledby="method-title">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker secondary">04 / Real world &amp; computer world</span>
+            <h2 id="method-title">Two systems, one method</h2>
+          </div>
+          <p>I do not keep one mental model for production C++ and another for how I train, focus, and live. The same control-theory rules govern both: measure the real baseline, protect attention, isolate faults, and let boring consistency compound.</p>
+        </div>
+
+        <div class="dual-grid">
+          <article class="dual-card">
+            <div class="dual-card-head">
+              <h3>Protect the working set</h3>
+              <span class="dual-num">01</span>
+            </div>
+            <div class="dual-pair">
+              <div class="world-block">
+                <span class="world-label">Computer world</span>
+                <p>Thread thrashing and cache eviction collapse throughput long before CPU utilization reaches 100%.</p>
+              </div>
+              <div class="world-block real-world">
+                <span class="world-label">Real world</span>
+                <p>Context switches cost the same in your head. Uninterrupted blocks with zero notifications protect deep reasoning.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="dual-card">
+            <div class="dual-card-head">
+              <h3>Read the spec before optimizing</h3>
+              <span class="dual-num">02</span>
+            </div>
+            <div class="dual-pair">
+              <div class="world-block">
+                <span class="world-label">Computer world</span>
+                <p>270 lines of clean, library-grade code running the wrong asymptotic still scores zero (a lesson earned at NOI 2020).</p>
+              </div>
+              <div class="world-block real-world">
+                <span class="world-label">Real world</span>
+                <p>No shortcut or exotic routine replaces boring fundamentals: sleep, structured training, and consistent food over months.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="dual-card">
+            <div class="dual-card-head">
+              <h3>Isolate faults under load</h3>
+              <span class="dual-num">03</span>
+            </div>
+            <div class="dual-pair">
+              <div class="world-block">
+                <span class="world-label">Computer world</span>
+                <p>One unhandled exception or slow downstream dependency should degrade gracefully, never cascade across a cluster.</p>
+              </div>
+              <div class="world-block real-world">
+                <span class="world-label">Real world</span>
+                <p>Composure under pressure is the same pattern: contain the single failure, stay operational, run the postmortem afterward.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="dual-card">
+            <div class="dual-card-head">
+              <h3>Measure, change one variable, repeat</h3>
+              <span class="dual-num">04</span>
+            </div>
+            <div class="dual-pair">
+              <div class="world-block">
+                <span class="world-label">Computer world</span>
+                <p>You never tune tail latency by intuition. You profile, inspect p99, change one thing, and verify on real hardware.</p>
+              </div>
+              <div class="world-block real-world">
+                <span class="world-label">Real world</span>
+                <p>Energy, recovery, and physical training respond to the same discipline: track honest baselines, hold steady, adjust slowly.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="dual-card">
+            <div class="dual-card-head">
+              <h3>Amortized cost beats heroic spikes</h3>
+              <span class="dual-num">05</span>
+            </div>
+            <div class="dual-pair">
+              <div class="world-block">
+                <span class="world-label">Computer world</span>
+                <p>Good data structures pay predictable small work up front so operations stay O(1) amortized at scale.</p>
+              </div>
+              <div class="world-block real-world">
+                <span class="world-label">Real world</span>
+                <p>14 years of C++ and over a year of disciplined gym recomposition look intense only from outside. Inside, it is just showing up every week.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="dual-card">
+            <div class="dual-card-head">
+              <h3>Delete the clever part</h3>
+              <span class="dual-num">06</span>
+            </div>
+            <div class="dual-pair">
+              <div class="world-block">
+                <span class="world-label">Computer world</span>
+                <p>Cutting a production VMware SQL query from 30 seconds to 1.5 seconds meant removing over-engineered complexity, not adding another layer.</p>
+              </div>
+              <div class="world-block real-world">
+                <span class="world-label">Real world</span>
+                <p>Clarity in engineering, public speaking, and daily habits comes from cutting everything that does not earn its keep.</p>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
-      <div class="credits">
-        Designed by <a href="https://alex-tsvetanov.github.io/">Alex Tsvetanov</a>
+    </section>
+
+    <section class="band" id="foundations" aria-labelledby="foundations-title">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">05 / Background &amp; capabilities</span>
+            <h2 id="foundations-title">Education, awards, and stack</h2>
+          </div>
+          <p>Formal computer science and cybersecurity training at Technical University of Sofia, eight years of algorithmic olympiads, and the tools I ship production code with.</p>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <h3 class="subhead">Education</h3>
+            <ol class="compact-list">
+              <li class="compact-row">
+                <span class="when">2026 - 2027</span>
+                <div>
+                  <h4>M.Eng. Computer and Software Engineering</h4>
+                  <p>Technical University of Sofia · 60 ECTS, state-funded, alongside full-time work. Cloud and distributed deployment, networks, advanced databases, parallel metaheuristics.</p>
+                </div>
+              </li>
+              <li class="compact-row">
+                <span class="when">2026 - 2027</span>
+                <div>
+                  <h4>M.Eng. Cybersecurity and Cybercrime Prevention</h4>
+                  <p>Technical University of Sofia · 60 ECTS, state-funded, alongside full-time work. Secure protocols (IPSec, TLS, PKI, Kerberos), web &amp; network security, digital forensics.</p>
+                </div>
+              </li>
+              <li class="compact-row">
+                <span class="when">2023 - 2026</span>
+                <div>
+                  <h4>B.Eng. Computer and Software Engineering</h4>
+                  <p>Technical University of Sofia · Grade: Excellent (240 ECTS). Thesis: "Design and Development of a Compile-time ORM library in C++".</p>
+                </div>
+              </li>
+              <li class="compact-row">
+                <span class="when">2022 - 2023</span>
+                <div>
+                  <h4>Engineering Technology (discontinued)</h4>
+                  <p>KU Leuven, Belgium · English-taught programme.</p>
+                </div>
+              </li>
+              <li class="compact-row">
+                <span class="when">2021 - 2022</span>
+                <div>
+                  <h4>Industrial Engineering (transferred)</h4>
+                  <p>Technical University of Sofia · English-taught programme, transferred abroad.</p>
+                </div>
+              </li>
+              <li class="compact-row">
+                <span class="when">2013 - 2021</span>
+                <div>
+                  <h4>Mathematics &amp; Informatics</h4>
+                  <p>Sofia High School of Mathematics (SMG) · Grade: Excellent.</p>
+                </div>
+              </li>
+            </ol>
+
+            <details class="expand-block">
+              <summary>Training academies &amp; research schools (2012 - 2019)</summary>
+              <ol class="compact-list">
+                <li class="compact-row"><span class="when">2016 - 2018</span><div><h4>Summer Research School, Bulgarian Academy of Sciences</h4><p>Cybersecurity, AI, and systems modelling under academic mentorship.</p></div></li>
+                <li class="compact-row"><span class="when">2018</span><div><h4>SAP Geeky Camp 5.0</h4><p>Selective summer camp on algorithms, data structures, and team engineering.</p></div></li>
+                <li class="compact-row"><span class="when">2017 - 2018</span><div><h4>Java Web Development, Telerik School Academy</h4><p>Java, Spring Framework, MVC, dependency injection.</p></div></li>
+                <li class="compact-row"><span class="when">2016 - 2017</span><div><h4>C# .NET &amp; Web Development, Telerik Software Academy</h4><p>ASP.NET, REST services, Node.js; all exams passed with distinction.</p></div></li>
+                <li class="compact-row"><span class="when">2012 - 2018</span><div><h4>Telerik Algo Academy &amp; Kids Academy</h4><p>C++ fundamentals, dynamic programming, graph algorithms, national contests.</p></div></li>
+              </ol>
+            </details>
+          </div>
+
+          <div>
+            <h3 class="subhead">Honors &amp; competitions</h3>
+            <ol class="compact-list">
+              <li class="compact-row"><span class="when">Oct 2025</span><div><h4>1st place, University Teams</h4><p>"Big SCHWARZ Interlude" cybersecurity hackathon, Sofia.</p></div></li>
+              <li class="compact-row"><span class="when">Oct 2019</span><div><h4>Runner-up, President's "John Atanasoff" Awards</h4><p>Presidency of the Republic of Bulgaria, Sofia.</p></div></li>
+              <li class="compact-row"><span class="when">Sep 2019</span><div><h4>Top 10, Best Youth Startup 2019</h4><p>Headstarter, Ustvarjalnik Youth Entrepreneurship Accelerator, Ljubljana.</p></div></li>
+              <li class="compact-row"><span class="when">May 2019</span><div><h4>1st place, National Entrepreneurship Competition</h4><p>Headstarter, Teenovator, Sofia.</p></div></li>
+              <li class="compact-row"><span class="when">Mar 2019</span><div><h4>Gold medal, Sofia Open</h4><p>Algorithmic programming competition.</p></div></li>
+              <li class="compact-row"><span class="when">2017 - 2018</span><div><h4>Bronze, International "John Atanasoff" &amp; Softuniada</h4><p>IATI Junior bronze (2017); Softuniada U16 silver (2017) and bronze (2018).</p></div></li>
+            </ol>
+
+            <h3 class="subhead" style="margin-top: var(--sp5);">Technical stack</h3>
+            <div class="stack-grid">
+              <div class="stack-box">
+                <h4>Languages</h4>
+                <p>C++11 to C++26 (primary), Go, Python, C, Java, C#.NET, TypeScript</p>
+              </div>
+              <div class="stack-box">
+                <h4>Systems &amp; Protocols</h4>
+                <p>IOCP, io_uring, kqueue, epoll, SIMD (xsimd / AVX-512), QUIC, TLS, HTTP, gRPC, native bindings</p>
+              </div>
+              <div class="stack-box">
+                <h4>Infrastructure</h4>
+                <p>Linux, Windows, macOS, Kubernetes, Helm, Docker, CMake, vcpkg, Jenkins, Artifactory</p>
+              </div>
+              <div class="stack-box">
+                <h4>Databases &amp; Tooling</h4>
+                <p>SQL, Redis, SQLite, strace, wrk, ApacheBench, SonarQube, Git, CI/CD</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: var(--sp6);">
+          <h3 class="subhead">Community, mentoring &amp; olympiad history</h3>
+          <ol class="compact-list">
+            <li class="compact-row"><span class="when">2018 - 2020</span><div><h4>Author &amp; Co-organizer, Open Doors Day (SMG)</h4><p>Three editions at Sofia High School of Mathematics with 19 alumni speakers and self-hosted livestream infrastructure. <a href="https://youtube.com/playlist?list=PLeH4dQCXauyJWcP6b1-d9E4oo5-82umZ2">Alumni playlist</a></p></div></li>
+            <li class="compact-row"><span class="when">2017 - 2018</span><div><h4>Student Mentor, CoderDojo at Telerik Academy</h4><p>Guided young learners through programming fundamentals and their first software projects.</p></div></li>
+            <li class="compact-row"><span class="when">2016 - 2017</span><div><h4>Web Developer, "Testrain" Academic Platform</h4><p>Built the web interface for an academic experiment simulating Silvan Tomkins' Affect and Script Theory.</p></div></li>
+            <li class="compact-row"><span class="when">2012 - 2021</span><div><h4>Sofia City Algorithmic Programming Team</h4><p>Competed from age 10 (first olympiad winter 2012, first gold medal September 2013 at age 11) through eight years of national and international contests.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="references" aria-labelledby="references-title">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">06 / Endorsements</span>
+            <h2 id="references-title">People I have worked with</h2>
+          </div>
+          <p>Unedited recommendations from architects, senior engineers, research directors, and managers across industry and academia.</p>
+        </div>
+
+        <div class="quotes-grid">
+          <figure class="quote-card">
+            <blockquote><p>"As part of the Architecture team, whose main responsibility was to prototype and introduce innovations, Alex Tsvetanov excelled as a fast learner. No matter which technology we picked (gRPC, Redis, vcpkg), he was always able to quickly learn it and directly build a fully functional prototype. And that was never easy, as he often needed to combine code that was tens of years old with recent technology that was not even suitable for our target platform."</p></blockquote>
+            <figcaption>
+              <img src="assets/img/testimonials/jan.jpeg" alt="" width="44" height="44" loading="lazy">
+              <div>
+                <a class="ref-name" href="https://www.linkedin.com/in/jan-st%C5%99%C3%ADtesk%C3%BD-429b5769">Jan Stříteský</a>
+                <span class="ref-role">Lead Software Architect, SCIA · April 2023</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card">
+            <blockquote><p>"Alex consistently demonstrates outstanding technical skills and a fearless approach to complex challenges. During our time together, he was instrumental in implementing key features and driving significant infrastructure improvements, directly contributing to the success and stability of our projects."</p></blockquote>
+            <figcaption>
+              <img src="assets/img/testimonials/noel.warren.jpg" alt="" width="44" height="44" loading="lazy">
+              <div>
+                <a class="ref-name" href="https://www.linkedin.com/in/noel-warren-350994216">Noel Warren</a>
+                <span class="ref-role">Senior Software Developer, Chaos · June 2025</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card">
+            <blockquote><p>"While in high school, Alex's interests focused on AI and Society 5.0. His innovative thinking led us to include him in a specialized young researchers' team for our studies on 'Society 5.0 towards 2030'. His AI results were further extended for a virtual teacher, providing a visionary outlook for the future of smart education. Alex is a fast-progressing and highly innovative researcher."</p></blockquote>
+            <figcaption>
+              <img src="assets/img/testimonials/zlatogor.minchev.jpg" alt="" width="44" height="44" loading="lazy">
+              <div>
+                <a class="ref-name" href="https://www.linkedin.com/in/zlatogor-minchev-632134a">Assoc. Prof. Zlatogor Minchev</a>
+                <span class="ref-role">JTSAC Director, IICT-BAS · March 2026</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card">
+            <blockquote><p>"Alex and I met during the 'Softuniada' coding contest where he demonstrated his technical skills in software development, high energy and keen attitude. Later, I hired him to teach a Python course to my students. I believe that Alex is a dedicated and strong developer with deep technical expertise and a serious attitude. He would be an asset to any tech team."</p></blockquote>
+            <figcaption>
+              <img src="assets/img/testimonials/nakov.jpg" alt="" width="44" height="44" loading="lazy">
+              <div>
+                <span class="ref-name">Svetlin Nakov</span>
+                <span class="ref-role">Co-Founder, SoftUni</span>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <details class="expand-block">
+          <summary>Additional reference (Codix)</summary>
+          <div class="quotes-grid">
+            <figure class="quote-card">
+              <blockquote><p>"Alex is not only an excellent programmer, but a sociable and motivated colleague with whom it is pleasant to communicate. He is extremely organized and can be relied upon to learn quickly and clearly, as well as to perform complex tasks independently. I am impressed with his attitude towards the work and the quality results he has achieved."</p></blockquote>
+              <figcaption>
+                <img src="assets/img/testimonials/irina.drencheva.jpeg" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a class="ref-name" href="https://www.linkedin.com/in/irina-drencheva-36406745">Irina Drencheva</a>
+                  <span class="ref-role">Software Dev Manager, Codix · October 2019</span>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="band" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <span class="section-kicker secondary">07 / About</span>
+          <h2 id="about-title" style="margin-bottom: var(--sp3);">Still asking what happens underneath</h2>
+          <p class="lead-about">I wrote my first lines of C++ in December 2012. Fourteen years later, the question has not changed: what is the machine actually doing under the abstraction?</p>
+          <p>That habit carried me from competitive programming and teaching at age 14 through enterprise backend engineering, rendering performance, distributed disaster recovery, IEEE publications, and ISO C++ standardization.</p>
+          <p>Outside software, I apply the same curiosity to brain health, structured strength training, football, table tennis, and rock and metal music. Between 2021 and 2023 I also spent time in competitive League of Legends as a coach, analyst, team manager, and color commentator.</p>
+          <p><strong>Languages:</strong> Bulgarian (native), English (C1, TOEFL 95). <strong>Based in:</strong> Sofia, Bulgaria.</p>
+        </div>
+
+        <div class="contact-box" id="contact">
+          <h3>Let's talk</h3>
+          <p>Working on a hard systems problem, inviting a speaker on C++ or async I/O, or exploring collaboration? Write directly.</p>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:alex_tsvetanov_2002@abv.bg">alex_tsvetanov_2002@abv.bg</a>
+            <a class="button button-quiet" href="CV.pdf?v=2026-12-02" download>Download full CV (PDF)</a>
+          </div>
+          <ul class="social-links">
+            <li><a href="https://www.linkedin.com/in/alex-tsvetanov/">LinkedIn</a></li>
+            <li><a href="https://github.com/Alex-Tsvetanov/">GitHub</a></li>
+            <li><a href="https://orcid.org/0009-0001-8369-150X">ORCID</a></li>
+            <li><a href="https://www.instagram.com/tsvetanov__alex/">Instagram</a></li>
+            <li><a href="https://www.facebook.com/alex.tsvetanov.2002">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span class="footer-sign">
+        <svg class="brand-mark" data-brand-mark="live" viewBox="0 0 160 160" aria-hidden="true">
+          <path class="mark-base" d="M71 18H89L144 142H122L80 46L38 142H16Z"/>
+          <path class="mark-accent" d="M55 101L80 120L105 101V118L80 137L55 118Z"/>
+        </svg>
+        All the way down.
+      </span>
+      <span><a href="/privacy.html">Privacy</a> · <button type="button" data-analytics-settings hidden>Analytics preferences</button> <a href="brand-lab.html">Brand Lab</a></span>
+      <span>© Alex Tsvetanov</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Brand Review Studio Bar (temporary review workbench; remove once winners are locked) -->
+  <aside class="studio-dock" id="studio-dock" aria-label="Brand review switcher">
+    <div class="studio-row">
+      <span class="studio-title">Brand Studio</span>
+
+      <div class="studio-controls">
+        <div class="studio-group" role="group" aria-label="Palette">
+          <span class="studio-label">Color</span>
+          <button class="studio-chip" type="button" data-set-palette="dual-earth" aria-pressed="true"><span class="swatch-pair"><span class="swatch-dot" style="background:#2DC98A"></span><span class="swatch-dot" style="background:#DF824E"></span></span>Sage+Copper</button>
+          <button class="studio-chip" type="button" data-set-palette="emerald" aria-pressed="false"><span class="swatch-dot" style="background:#1CC978"></span>Emerald</button>
+          <button class="studio-chip" type="button" data-set-palette="brass" aria-pressed="false"><span class="swatch-dot" style="background:#D6AA56"></span>Brass</button>
+          <button class="studio-chip" type="button" data-set-palette="vermilion" aria-pressed="false"><span class="swatch-dot" style="background:#F05240"></span>Vermilion</button>
+          <button class="studio-chip" type="button" data-set-palette="monolith" aria-pressed="false"><span class="swatch-dot" style="background:#A1A1AA"></span>Mono</button>
+        </div>
+
+        <div class="studio-group" role="group" aria-label="Logo mark">
+          <span class="studio-label">Logo</span>
+          <button class="studio-chip" type="button" data-set-mark="apex" aria-pressed="true">Apex A</button>
+          <button class="studio-chip" type="button" data-set-mark="brackets" aria-pressed="false">&lt;|&gt;</button>
+          <button class="studio-chip" type="button" data-set-mark="descent" aria-pressed="false">Descent</button>
+          <button class="studio-chip" type="button" data-set-mark="strata" aria-pressed="false">Strata</button>
+          <button class="studio-chip" type="button" data-set-mark="ac" aria-pressed="false">АЦ</button>
+        </div>
+
+        <div class="studio-group">
+          <label class="studio-label" for="studio-tagline-select">Line</label>
+          <select class="studio-select" id="studio-tagline-select">
+            <option value="one-discipline">One discipline. Every system.</option>
+            <option value="all-the-way-down">All the way down.</option>
+            <option value="no-black-boxes">No black boxes.</option>
+            <option value="fundamentals-first">Fundamentals, not shortcuts.</option>
+            <option value="beneath-abstraction">Go beneath the abstraction.</option>
+            <option value="master-both">Master yourself. Master the system.</option>
+          </select>
+        </div>
+
+        <div class="studio-group">
+          <label class="studio-label" for="studio-portrait-select">Hero</label>
+          <select class="studio-select" id="studio-portrait-select">
+            <option value="studio">Studio portrait</option>
+            <option value="outdoor">Outdoor leather</option>
+            <option value="mark-only">Mark only</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="studio-actions">
+        <a class="studio-link" href="brand-lab.html">Compare All -></a>
+        <button class="studio-copy" type="button" data-copy-picks>Copy picks</button>
+        <button class="studio-toggle" type="button" id="studio-collapse-btn">Hide</button>
       </div>
     </div>
-  </footer><!-- End Footer -->
-
-  <div id="preloader"></div>
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+  </aside>
 </body>
-
 </html>
