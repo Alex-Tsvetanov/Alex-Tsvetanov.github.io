@@ -35,6 +35,14 @@
   };
 
   const MARKS = {
+    ats: {
+      name: 'Bespoke ATs',
+      label: 'Unified architectural ATs monogram with shared 1:4 bevel and crossbar axis',
+      svgInner:
+        '<path class="mark-base" fill-rule="evenodd" d="M37 26H50L77 134H62L55 107H32L25 134H10ZM43.5 52L34 95H53Z"/>' +
+        '<path class="mark-accent" d="M63 26H150V42H104V134H89V42H67Z"/>' +
+        '<path class="mark-accent" d="M150 68V80H126V95H140Q150 95 150 105V124Q150 134 140 134H114V122H138V107H124Q114 107 114 97V78Q114 68 124 68Z"/>'
+    },
     apex: {
       name: 'Apex A + Notch',
       label: 'Architectural A with downward kernel chevron',
