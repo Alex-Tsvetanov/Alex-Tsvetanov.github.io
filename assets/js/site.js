@@ -9,7 +9,7 @@
 (function () {
   'use strict';
 
-  const STORAGE_KEY = 'at_brand_v3';
+  const STORAGE_KEY = 'at_brand_v4';
 
   const PALETTES = {
     'warm-trust': {
@@ -93,6 +93,19 @@
   // - light: standard optical stroke weight for dark ink on light surfaces
   // - dark: ~7% thinned strokes for light ink on dark surfaces
   const MARKS = {
+    descent: {
+      name: 'Optic Descent',
+      light:
+        '<path class="mark-base" d="M21 25.5L80 53.5L139 25.5V38L80 66L21 38Z"/>' +
+        '<path class="mark-base" d="M33 53.5L80 76L127 53.5V66L80 88.5L33 66Z"/>' +
+        '<path class="mark-base" d="M45 81.5L80 98.5L115 81.5V94L80 111L45 94Z"/>' +
+        '<path class="mark-accent" d="M33 121.2H127V132H33Z"/>',
+      dark:
+        '<path class="mark-base" d="M21.8 25.9L80 53.4L138.2 25.9V37.4L80 64.9L21.8 37.4Z"/>' +
+        '<path class="mark-base" d="M33.8 53.9L80 75.9L126.2 53.9V65.4L80 87.4L33.8 65.4Z"/>' +
+        '<path class="mark-base" d="M45.8 81.9L80 98.4L114.2 81.9V93.4L80 109.9L45.8 93.4Z"/>' +
+        '<path class="mark-accent" d="M33.6 122H126.4V132H33.6Z"/>'
+    },
     wordmark: {
       name: 'Editorial AT.',
       light:
@@ -146,11 +159,11 @@
     '</g>';
 
   const DEFAULT_STATE = {
-    palette: 'warm-trust',
+    palette: 'warm-earth',
     theme: 'light',
-    mark: 'wordmark',
+    mark: 'descent',
     motion: 'calm',
-    portrait: 'diploma-open'
+    portrait: 'diploma-leather-tie'
   };
 
   const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
