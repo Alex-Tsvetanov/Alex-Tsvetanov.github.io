@@ -158,9 +158,11 @@
               <h3>Senior C++ Engineer</h3>
               <ul class="impact-list">
                 <li><strong>Disaster Recovery to GA:</strong> Customers could not recover workloads without leaving the product. Led a cross-functional team of 4 to ship failover, failback, and replicas from the console for Cyber Frame and Virtuozzo Hybrid Infrastructure across 31 production data centers.</li>
-                <li><strong>Customer billing pipeline:</strong> The product launched with no way to invoice tenants. Built per-tenant usage metering, aggregation, and reporting, then tracked down and fixed root causes of billing faults across 4 data centers.</li>
-                <li><strong>Kubernetes file-level restore:</strong> Restoring a single file previously required restoring an entire volume. Shipped incremental file-level restore for multi-terabyte Kubernetes clusters on an agent I rewrote from C++ to Go.</li>
-                <li><strong>CI triage automation:</strong> Automated manual build-failure triage with an AI-assisted Jenkins analyser spanning Jenkins, Jira, Bitbucket, and Git APIs; integrated the <a href="https://github.com/hyphen-2025/cyber-pilot">Cypilot</a> SDLC kit into team workflow.</li>
+                <li><strong>Multi-DC release observability:</strong> Release teams lacked a live, cross-region view of deployed builds and drift. Designed and shipped a production Go component-rollout tracking engine, REST API, CLI, and web UI covering live versions, rollback history, and release artifacts across data centers — built spec-first with 57 acceptance tests.</li>
+                <li><strong>Customer billing &amp; license enforcement:</strong> The product launched with no way to invoice tenants. Built per-tenant usage metering, monthly proration, aggregation, and tenant-lifecycle license enforcement, then diagnosed and fixed billing faults across 4 production data centers.</li>
+                <li><strong>Kubernetes file-level restore:</strong> Restoring a single file previously required restoring an entire volume. Shipped incremental file- and folder-level backup and restore for multi-terabyte Kubernetes clusters on an agent I rewrote from C++ to Go.</li>
+                <li><strong>Security audits &amp; CVE response:</strong> Led live-system and C/C++ source exposure verification across appliances, hypervisor stacks, and cloud services for a critical Linux kernel <code>nfsd</code> vulnerability, and authored a cross-service OIDC/SSO STRIDE threat model spanning gateway, identity, and hypervisor boundaries.</li>
+                <li><strong>CI acceleration &amp; AI-assisted engineering:</strong> Profiled slow Jenkins PR pipelines (isolating redundant image fetches and serial bottlenecks) and built Go integration facades across Jenkins, Jira, Bitbucket, and Git APIs; drove team adoption of spec-first, AI-assisted SDLC workflows (including an internal R&amp;D tech talk).</li>
               </ul>
             </div>
           </li>
@@ -287,18 +289,20 @@
               <span class="project-meta">2017 – Present</span>
             </div>
             <p>Cross-platform C++20 web framework with a coroutine I/O scheduler, lock-free queues, and a unified async API over IOCP, io_uring, and kqueue. Earlier Windows/Linux benchmarks measured 750k to 1.2M req/s (workload-dependent; part of a patent application).</p>
-<pre class="code-snippet"><span class="cm">// Same source across Windows, Linux, macOS</span>
-app.get(<span class="kw">"/"</span>, [](Request&amp; req) -&gt; Task {
-  <span class="kw">co_await</span> io::read(req.socket, buf);
-  <span class="cm">// IOCP | io_uring | kqueue</span>
-});</pre>
+<pre class="code-snippet"><span class="cm">// Coroute v2 · examples/Samples/hello_world</span>
+coroute::App app;
+app.get&lt;size_t&gt;(<span class="kw">"/user/{id}"</span>,
+  [](size_t id, Request&amp;) -&gt; Task&lt;Response&gt; {
+    <span class="kw">co_return</span> Response::ok(std::to_string(id));
+  });
+app.run(8080);</pre>
             <ul class="tag-row">
               <li>C++20 Coroutines</li>
               <li>Async I/O</li>
               <li>HTTP</li>
             </ul>
             <div class="card-footer">
-              <a href="https://github.com/Alex-Tsvetanov/WebFrame">Explore on GitHub</a>
+              <a href="https://github.com/WebFrame">Explore on GitHub</a>
               <span class="mono" aria-hidden="true">→</span>
             </div>
           </article>
@@ -309,11 +313,13 @@ app.get(<span class="kw">"/"</span>, [](Request&amp; req) -&gt; Task {
               <span class="project-meta">B.Eng. Thesis · 2026</span>
             </div>
             <p>A C++23 ORM that encodes relational queries directly in the type system so structural mismatches fail at compile time instead of production. Supports typed fields, joins, parameter binding, SQLite, and mock backends.</p>
-<pre class="code-snippet"><span class="kw">constexpr auto</span> query = orm::select(
-  orm::field&lt;&amp;User::id&gt;,
-  orm::field&lt;&amp;User::name&gt;
-).where(orm::eq&lt;&amp;User::active&gt;);
-<span class="cm">// Checked before the binary ships</span></pre>
+<pre class="code-snippet"><span class="cm">// cpp-for-everything/ORM · README.md</span>
+<span class="kw">constexpr auto</span> q = orm::select(
+  orm::field&lt;&amp;User::id&gt;, orm::field&lt;&amp;User::name&gt;
+).where(
+  orm::field&lt;&amp;User::id&gt; == orm::Placeholder&lt;int&gt;{}
+);
+<span class="kw">auto</span> res = db.execute(q, 42);</pre>
             <ul class="tag-row">
               <li>C++23</li>
               <li>Typed Queries</li>
@@ -331,11 +337,13 @@ app.get(<span class="kw">"/"</span>, [](Request&amp; req) -&gt; Task {
               <span class="project-meta">Compile-time C++</span>
             </div>
             <p>Zero-codegen Protocol Buffers: schema parsing, static reflection, and serialization directly inside the C++ compiler — removing external <code>protoc</code> build friction while binding wire formats tightly to C++ types.</p>
-<pre class="code-snippet"><span class="kw">message</span> Person {
-  string name = 1;
-  int32  id   = 2;
+<pre class="code-snippet"><span class="cm">// examples/person.cpp · C++26 P2996 reflection</span>
+<span class="kw">consteval</span> {
+  ctpb::define_message&lt;proto, <span class="kw">"Person"</span>&gt;();
 }
-<span class="cm">// Parsed directly into C++ types</span></pre>
+<span class="kw">using</span> Person = ctpb::message_t&lt;proto, <span class="kw">"Person"</span>&gt;;
+<span class="kw">auto</span> wire = ctpb::encode(p);
+<span class="kw">auto</span> out  = ctpb::decode&lt;Person&gt;(wire);</pre>
             <ul class="tag-row">
               <li>Static Reflection</li>
               <li>Protobuf</li>
@@ -655,7 +663,7 @@ app.get(<span class="kw">"/"</span>, [](Request&amp; req) -&gt; Task {
               </div>
               <div class="stack-box">
                 <h4>Systems &amp; Protocols</h4>
-                <p>IOCP, io_uring, kqueue, epoll, SIMD (xsimd / AVX-512), QUIC, TLS, HTTP, gRPC, native bindings</p>
+                <p>IOCP, io_uring, kqueue, epoll, SIMD (xsimd / AVX-512), QUIC, TLS, OIDC, HTTP, gRPC, native bindings</p>
               </div>
               <div class="stack-box">
                 <h4>Infrastructure</h4>
@@ -663,7 +671,7 @@ app.get(<span class="kw">"/"</span>, [](Request&amp; req) -&gt; Task {
               </div>
               <div class="stack-box">
                 <h4>Databases &amp; Tooling</h4>
-                <p>SQL, Redis, SQLite, strace, wrk, ApacheBench, SonarQube, Git, CI/CD</p>
+                <p>SQL, Redis, SQLite, Prometheus, strace, wrk, ApacheBench, SonarQube, Git, CI/CD</p>
               </div>
             </div>
           </div>
