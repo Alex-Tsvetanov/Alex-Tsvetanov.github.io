@@ -16,7 +16,7 @@
   <link rel="preload" href="assets/brand/fonts/IBMPlexSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/brand/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/brand/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=2026-12-04-d">
+  <link rel="stylesheet" href="assets/css/site.css?v=2026-12-06-a">
 
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Alex Tsvetanov">
@@ -30,7 +30,7 @@
   <meta name="twitter:creator" content="@coder_of_worlds">
 
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://alex-tsvetanov.github.io/#person","name":"Alex Tsvetanov","alternateName":"Алекс Цветанов","url":"https://alex-tsvetanov.github.io/","image":"https://alex-tsvetanov.github.io/assets/brand/portrait-diploma-leather-tie-960.webp","jobTitle":"Senior C++ Engineer","description":"Systems engineer, ISO C++ WG21 member, researcher and speaker based in Sofia, Bulgaria.","knowsAbout":["C++","Systems programming","Concurrency","Asynchronous I/O","Distributed systems","Compile-time programming"],"sameAs":["https://www.linkedin.com/in/alex-tsvetanov/","https://github.com/Alex-Tsvetanov/","https://orcid.org/0009-0001-8369-150X","https://www.instagram.com/tsvetanov__alex/"]},{"@type":"WebSite","@id":"https://alex-tsvetanov.github.io/#website","url":"https://alex-tsvetanov.github.io/","name":"Alex Tsvetanov","inLanguage":"en","publisher":{"@id":"https://alex-tsvetanov.github.io/#person"}},{"@type":"ProfilePage","url":"https://alex-tsvetanov.github.io/","name":"Alex Tsvetanov | Senior C++ Systems Engineer & Researcher","inLanguage":"en","mainEntity":{"@id":"https://alex-tsvetanov.github.io/#person"},"isPartOf":{"@id":"https://alex-tsvetanov.github.io/#website"}}]}</script>
-  <script src="assets/js/site.js?v=2026-12-04-d"></script>
+  <script src="assets/js/site.js?v=2026-12-06-b"></script>
   <script src="/assets/js/analytics-config.js?v=1" defer></script>
   <script src="/assets/js/site-analytics.js?v=1" defer></script>
 </head>
@@ -289,6 +289,10 @@
               <span class="project-meta">2017 – Present</span>
             </div>
             <p>Cross-platform C++20 web framework with a coroutine I/O scheduler, lock-free queues, and a unified async API over IOCP, io_uring, and kqueue. Earlier Windows/Linux benchmarks measured 750k to 1.2M req/s (workload-dependent; part of a patent application).</p>
+            <div class="code-stage" data-build-stage
+                 data-build-phase-1="cmake --preset release · lowering coroutine frame…"
+                 data-build-phase-2="linking io_uring · kqueue · IOCP…"
+                 data-build-done="io_uring | kqueue | IOCP · Task&lt;Response&gt;">
 <pre class="code-snippet"><span class="cm">// Coroute v2 · examples/Samples/hello_world</span>
 coroute::App app;
 app.get&lt;size_t&gt;(<span class="kw">"/user/{id}"</span>,
@@ -296,6 +300,12 @@ app.get&lt;size_t&gt;(<span class="kw">"/user/{id}"</span>,
     <span class="kw">co_return</span> Response::ok(std::to_string(id));
   });
 app.run(8080);</pre>
+              <div class="code-status" aria-live="polite">
+                <span class="code-status-dot" aria-hidden="true"></span>
+                <span class="code-status-text">io_uring | kqueue | IOCP · Task&lt;Response&gt;</span>
+                <button class="code-replay-btn" type="button" data-build-replay aria-label="Replay build pass for Coroute">Replay</button>
+              </div>
+            </div>
             <ul class="tag-row">
               <li>C++20 Coroutines</li>
               <li>Async I/O</li>
@@ -313,6 +323,10 @@ app.run(8080);</pre>
               <span class="project-meta">B.Eng. Thesis · 2026</span>
             </div>
             <p>A C++23 ORM that encodes relational queries directly in the type system so structural mismatches fail at compile time instead of production. Supports typed fields, joins, parameter binding, SQLite, and mock backends.</p>
+            <div class="code-stage" data-build-stage
+                 data-build-phase-1="c++ -std=c++23 · verifying query IR…"
+                 data-build-phase-2="evaluating static_asserts &amp; bindings…"
+                 data-build-done="compile-time checked · 226 tests · 0 runtime SQL">
 <pre class="code-snippet"><span class="cm">// cpp-for-everything/ORM · README.md</span>
 <span class="kw">constexpr auto</span> q = orm::select(
   orm::field&lt;&amp;User::id&gt;, orm::field&lt;&amp;User::name&gt;
@@ -320,6 +334,12 @@ app.run(8080);</pre>
   orm::field&lt;&amp;User::id&gt; == orm::Placeholder&lt;int&gt;{}
 );
 <span class="kw">auto</span> res = db.execute(q, 42);</pre>
+              <div class="code-status" aria-live="polite">
+                <span class="code-status-dot" aria-hidden="true"></span>
+                <span class="code-status-text">compile-time checked · 226 tests · 0 runtime SQL</span>
+                <button class="code-replay-btn" type="button" data-build-replay aria-label="Replay build pass for Compile-time ORM">Replay</button>
+              </div>
+            </div>
             <ul class="tag-row">
               <li>C++23</li>
               <li>Typed Queries</li>
@@ -337,6 +357,10 @@ app.run(8080);</pre>
               <span class="project-meta">Compile-time C++</span>
             </div>
             <p>Zero-codegen Protocol Buffers: schema parsing, static reflection, and serialization directly inside the C++ compiler — removing external <code>protoc</code> build friction while binding wire formats tightly to C++ types.</p>
+            <div class="code-stage" data-build-stage
+                 data-build-phase-1="clang++ -std=c++26 -freflection · #embed proto…"
+                 data-build-phase-2="splicing consteval struct Person…"
+                 data-build-done="0 codegen · 5.6× encode · 18.8 KB stripped">
 <pre class="code-snippet"><span class="cm">// examples/person.cpp · C++26 P2996 reflection</span>
 <span class="kw">consteval</span> {
   ctpb::define_message&lt;proto, <span class="kw">"Person"</span>&gt;();
@@ -344,6 +368,12 @@ app.run(8080);</pre>
 <span class="kw">using</span> Person = ctpb::message_t&lt;proto, <span class="kw">"Person"</span>&gt;;
 <span class="kw">auto</span> wire = ctpb::encode(p);
 <span class="kw">auto</span> out  = ctpb::decode&lt;Person&gt;(wire);</pre>
+              <div class="code-status" aria-live="polite">
+                <span class="code-status-dot" aria-hidden="true"></span>
+                <span class="code-status-text">0 codegen · 5.6× encode · 18.8 KB stripped</span>
+                <button class="code-replay-btn" type="button" data-build-replay aria-label="Replay build pass for Compile-time Protobuf">Replay</button>
+              </div>
+            </div>
             <ul class="tag-row">
               <li>Static Reflection</li>
               <li>Protobuf</li>

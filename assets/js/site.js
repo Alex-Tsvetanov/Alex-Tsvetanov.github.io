@@ -588,6 +588,124 @@
     });
   }
 
+  function initCodeBuildStages() {
+    const stages = Array.from(document.querySelectorAll('[data-build-stage]'));
+    if (!stages.length) return;
+
+    const prepared = stages.map((stage) => {
+      const pre = stage.querySelector('.code-snippet');
+      const statusText = stage.querySelector('.code-status-text');
+      const replayBtn = stage.querySelector('[data-build-replay]');
+      if (!pre || !statusText) return null;
+
+      const rawLines = pre.innerHTML.split('\n');
+      pre.innerHTML = rawLines
+        .map((line) => `<span class="code-line">${line || ' '}</span>`)
+        .join('');
+
+      const lines = Array.from(pre.querySelectorAll('.code-line'));
+      const entry = {
+        stage,
+        lines,
+        statusText,
+        replayBtn,
+        phase1: stage.dataset.buildPhase1 || 'compiling…',
+        phase2: stage.dataset.buildPhase2 || 'verifying…',
+        done: stage.dataset.buildDone || statusText.textContent,
+        timers: []
+      };
+
+      if (replayBtn) {
+        replayBtn.addEventListener('click', () => runStage(entry, 0, true));
+      }
+
+      return entry;
+    }).filter(Boolean);
+
+    function clearTimers(entry) {
+      entry.timers.forEach((id) => clearTimeout(id));
+      entry.timers.length = 0;
+    }
+
+    function runStage(entry, delayMs, manual) {
+      const isMinimal = reducedMotion || document.documentElement.dataset.motion === 'minimal';
+      clearTimers(entry);
+
+      if (isMinimal) {
+        if (!manual) return;
+        entry.stage.classList.add('is-building');
+        entry.statusText.textContent = entry.phase1;
+        entry.timers.push(setTimeout(() => {
+          entry.stage.classList.remove('is-building');
+          entry.stage.classList.add('is-done');
+          entry.statusText.textContent = entry.done;
+        }, 260));
+        return;
+      }
+
+      const stepMs = document.documentElement.dataset.motion === 'expressive' ? 135 : 115;
+      const start = () => {
+        entry.stage.classList.remove('is-done');
+        entry.stage.classList.add('is-building');
+        entry.stage.style.setProperty('--build-progress', '0.06');
+        entry.statusText.textContent = entry.phase1;
+
+        entry.lines.forEach((line) => {
+          line.classList.remove('is-active');
+          line.classList.add('is-pending');
+        });
+
+        const mid = Math.max(1, Math.floor(entry.lines.length / 2));
+        entry.lines.forEach((line, idx) => {
+          entry.timers.push(setTimeout(() => {
+            if (idx > 0) entry.lines[idx - 1].classList.remove('is-active');
+            line.classList.remove('is-pending');
+            line.classList.add('is-active');
+            const progress = ((idx + 1) / (entry.lines.length + 1)).toFixed(3);
+            entry.stage.style.setProperty('--build-progress', progress);
+            if (idx === mid) {
+              entry.statusText.textContent = entry.phase2;
+            }
+          }, idx * stepMs + 80));
+        });
+
+        entry.timers.push(setTimeout(() => {
+          entry.lines.forEach((line) => line.classList.remove('is-pending', 'is-active'));
+          entry.stage.style.setProperty('--build-progress', '1');
+          entry.stage.classList.remove('is-building');
+          entry.stage.classList.add('is-done');
+          entry.statusText.textContent = entry.done;
+        }, entry.lines.length * stepMs + 280));
+      };
+
+      if (delayMs > 0) {
+        entry.timers.push(setTimeout(start, delayMs));
+      } else {
+        start();
+      }
+    }
+
+    if (reducedMotion || document.documentElement.dataset.motion === 'minimal') return;
+    if (!('IntersectionObserver' in window)) return;
+
+    const entryByStage = new Map(prepared.map((e) => [e.stage, e]));
+    const io = new IntersectionObserver(
+      (entries) => {
+        const newlyVisible = entries
+          .filter((e) => e.isIntersecting)
+          .map((e) => entryByStage.get(e.target))
+          .filter(Boolean);
+
+        newlyVisible.forEach((entry, idx) => {
+          io.unobserve(entry.stage);
+          runStage(entry, 220 + idx * 260, false);
+        });
+      },
+      { threshold: 0.7, rootMargin: '0px 0px -18% 0px' }
+    );
+    prepared.forEach((entry) => io.observe(entry.stage));
+  }
+
   function initCopyEmail() {
     document.querySelectorAll('[data-copy-email]').forEach((btn) => {
       btn.addEventListener('click', async () => {
@@ -612,6 +730,7 @@
     initScrollReveal();
     initCountUp();
     initSpringSegmentedLens();
+    initCodeBuildStages();
     initPortraitSpring();
     initSpringDetails();
     initCopyEmail();
